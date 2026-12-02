@@ -39,7 +39,7 @@
    - BHR           : calendar.bh
    - KAZ           : cycling.kz (federation), athletex.kz (Tengri series)
    - UZB           : velosport.uz (federation), ozsport.uz
-   Last checked: 2026-11-30
+   Last checked: 2026-12-02
    ============================================================ */
 /* Email address that receives "Suggest an event" forms from dealers.
    Leave empty ("") to hide the Suggest button. */
@@ -47,30 +47,9 @@ window.SHIMANO_EVENTS_CONTACT = "tuncay.gecim@shimano-eu.com";
 
 /* Date the calendar was last checked — shown as "UPDATED 14 OCT" in the panel header.
    Update together with "Last checked" above on every scan. */
-window.SHIMANO_EVENTS_UPDATED = "2026-11-30";
+window.SHIMANO_EVENTS_UPDATED = "2026-12-02";
 
 window.SHIMANO_EVENTS = [
-  {
-    name: "IRONMAN 70.3 Türkiye",
-    start: "2026-11-01", end: "2026-11-01",
-    city: "Belek, Antalya", country: "TUR",
-    type: "triathlon", label: "IRONMAN 70.3",
-    url: "https://www.ahotu.com/event/ironman-70-3-turkey"
-  },
-  {
-    name: "Khorfakkan Triathlon",
-    start: "2026-11-01", end: "2026-11-01",
-    city: "Khor Fakkan", country: "UAE",
-    type: "triathlon", label: "Triathlon",
-    url: "https://www.hopasports.com/en/event/oceanic-khorfakkan-triathlon-series-race-1-of-2-2"
-  },
-  {
-    name: "Dubai Ride",
-    start: "2026-11-01", end: "2026-11-01",
-    city: "Dubai", country: "UAE",
-    type: "community", label: "Community Ride",
-    url: "https://www.dubairide.com/"
-  },
   {
     name: "Riyadh 100K Road Race",
     start: "2026-11-13", end: "2026-11-13",
@@ -163,13 +142,6 @@ window.SHIMANO_EVENTS = [
     city: "Ile River Valley", country: "KAZ",
     type: "community", label: "Ultra Ride",
     url: "https://athletex.kz/"
-  },
-  {
-    name: "Khorfakkan Clouds Race",
-    start: "2026-10-31", end: "2026-10-31",
-    city: "Khor Fakkan", country: "UAE",
-    type: "community", label: "Road Race",
-    url: "https://www.hopasports.com/"
   },
   {
     name: "Dubai T100",
