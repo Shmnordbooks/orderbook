@@ -39,7 +39,7 @@
    - BHR           : calendar.bh
    - KAZ           : cycling.kz (federation), athletex.kz (Tengri series)
    - UZB           : velosport.uz (federation), ozsport.uz
-   Last checked: 2026-12-02
+   Last checked: 2026-12-04
    ============================================================ */
 /* Email address that receives "Suggest an event" forms from dealers.
    Leave empty ("") to hide the Suggest button. */
@@ -47,7 +47,7 @@ window.SHIMANO_EVENTS_CONTACT = "tuncay.gecim@shimano-eu.com";
 
 /* Date the calendar was last checked — shown as "UPDATED 14 OCT" in the panel header.
    Update together with "Last checked" above on every scan. */
-window.SHIMANO_EVENTS_UPDATED = "2026-12-02";
+window.SHIMANO_EVENTS_UPDATED = "2026-12-04";
 
 window.SHIMANO_EVENTS = [
   {
@@ -177,13 +177,6 @@ window.SHIMANO_EVENTS = [
     city: "Sir Bani Yas Island", country: "UAE",
     type: "triathlon", label: "Challenge",
     url: "https://www.ahotu.com/calendar/triathlon/united-arab-emirates"
-  },
-  {
-    name: "Falcon Daman Series R2",
-    start: "2026-11-03", end: "2026-11-03",
-    city: "Hudayriyat, Abu Dhabi", country: "UAE",
-    type: "local", label: "Race Series",
-    url: "https://www.sported.ae/event-type/cycling/"
   },
   {
     name: "Falcon Daman Series R3",
