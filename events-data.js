@@ -39,7 +39,7 @@
    - BHR           : calendar.bh
    - KAZ           : cycling.kz (federation), athletex.kz (Tengri series)
    - UZB           : velosport.uz (federation), ozsport.uz
-   Last checked: 2026-12-07
+   Last checked: 2026-12-09
    ============================================================ */
 /* Email address that receives "Suggest an event" forms from dealers.
    Leave empty ("") to hide the Suggest button. */
@@ -47,7 +47,7 @@ window.SHIMANO_EVENTS_CONTACT = "tuncay.gecim@shimano-eu.com";
 
 /* Date the calendar was last checked — shown as "UPDATED 14 OCT" in the panel header.
    Update together with "Last checked" above on every scan. */
-window.SHIMANO_EVENTS_UPDATED = "2026-12-07";
+window.SHIMANO_EVENTS_UPDATED = "2026-12-09";
 
 window.SHIMANO_EVENTS = [
   {
@@ -212,13 +212,6 @@ window.SHIMANO_EVENTS = [
     city: "Manama", country: "BHR",
     type: "triathlon", label: "IRONMAN 70.3",
     url: "https://www.ironman.com/races/im703-bahrain"
-  },
-  {
-    name: "UCI Granfondo Antalya",
-    start: "2026-11-08", end: "2026-11-08",
-    city: "Antalya", country: "TUR",
-    type: "community", label: "UCI Gran Fondo",
-    url: "https://www.ahotu.com/calendar/cycling/turkey"
   },
   {
     name: "Falcon Daman Series R5",
@@ -486,13 +479,6 @@ window.SHIMANO_EVENTS = [
     city: "Taroudant", country: "MAR",
     type: "community", label: "Gran Fondo",
     url: "https://www.finishers.com/en/event/atlas-gran-fondo-2"
-  },
-  {
-    name: "Trail Seeker MTB Race",
-    start: "2026-11-08", end: "2026-11-08",
-    city: "Dubai", country: "UAE",
-    type: "local", label: "MTB",
-    url: "https://www.premieronline.com/calendar"
   },
   {
     name: "Education City Tri #2",
