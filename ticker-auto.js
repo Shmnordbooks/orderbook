@@ -3,8 +3,8 @@
 window.SHIMANO_TICKER_AUTO = [
   {
     "title": "Stock updated: 15 Dec 2026",
-    "added": "2026-12-15",
-    "expires": "2026-12-22",
+    "added": "2026-12-16",
+    "expires": "2026-12-23",
     "auto": "stamp"
   },
   {
