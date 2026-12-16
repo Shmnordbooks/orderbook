@@ -2,17 +2,17 @@
    Replaced on every stock update push. */
 window.SHIMANO_TICKER_AUTO = [
   {
-    "title": "Stock updated: 15 Dec 2026",
+    "title": "Stock updated: 16 Dec 2026",
     "added": "2026-12-16",
     "expires": "2026-12-23",
     "auto": "stamp"
   },
   {
-    "title": "HARDGOODS: 173 back in stock",
+    "title": "HARDGOODS: 174 back in stock",
     "link": "hardgoods.html",
-    "added": "2026-12-15",
+    "added": "2026-12-16",
     "auto": "change",
-    "expires": "2026-12-22",
+    "expires": "2026-12-23",
     "items": [
       {"c": "IFCR8100PEXXF", "n": "Crankset 12-Speed", "d": "FC-R8100 175mm w/o CR", "t": "2026-12-14"},
       {"c": "IFCR9200CX40", "n": "Crankset 12-Speed", "d": "FC-R9200 170mm 54-40T", "t": "2026-12-15"},
@@ -81,6 +81,7 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "Y0AY98030", "n": "Ball Retainer 5/32in", "d": "HB-RS770", "g": "HUBS", "t": "2026-12-15"},
       {"c": "EFHQC500MSBZB", "n": "Freehub 12s 135/32 Black", "d": "FH-QC500-MS Disc Brake CL", "g": "HUBS", "t": "2026-12-14"},
       {"c": "EFHTC500MSB", "n": "Freehub 12s 142/32 Thru Black", "d": "FH-TC500-MS Disc Brake CL", "g": "HUBS", "t": "2026-12-14"},
+      {"c": "EFHTC600HMBBL", "n": "Freehub 8/10s 148/32 ThruBlack", "d": "FH-TC600-HM-B Disc Brake CL", "g": "HUBS", "t": "2026-12-16"},
       {"c": "EFHTC500HMC", "n": "Freehub 8/11s 142/28 ThruBlack", "d": "FH-TC500-HM Disc Brake CL", "g": "HUBS", "t": "2026-12-14"},
       {"c": "EFHTC500HMB", "n": "Freehub 8/11s 142/32 ThruBlack", "d": "FH-TC500-HM Disc Brake CL", "g": "HUBS", "t": "2026-12-14"},
       {"c": "Y39E98020", "n": "Hub Axle Unit", "d": "FH-M8010", "g": "HUBS", "t": "2026-12-14"},
@@ -105,7 +106,6 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "Y3HV48000", "n": "Ball Bearing", "d": "FH-MT410", "g": "Spare Parts", "t": "2026-12-15"},
       {"c": "Y3D498050", "n": "Ball Retainer 3/16\\", "d": "FH-M810", "g": "Spare Parts", "t": "2026-12-15"},
       {"c": "Y26J98030", "n": "Ball Retainer 3/16\\", "d": "HB-M770", "g": "Spare Parts", "t": "2026-12-14"},
-      {"c": "Y36U98030", "n": "Ball Retainer 7/32\\", "d": "SG-3D55", "g": "Spare Parts", "t": "2026-12-15"},
       {"c": "Y8J712100", "n": "Bleeding Spacer", "d": "BR-M615", "g": "Spare Parts", "t": "2026-12-14"},
       {"c": "Y3GK89000", "n": "Boot", "d": "RD-R9250", "g": "Spare Parts", "t": "2026-12-14"},
       {"c": "Y86C98100", "n": "Bracket Cover Pair", "d": "BL-1055 Black", "g": "Spare Parts", "t": "2026-12-14"},
@@ -148,11 +148,11 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "Y3HY9802T", "n": "Inner Plate", "d": "RD-R7150", "g": "Spare Parts", "t": "2026-12-14"},
       {"c": "Y3FW16000", "n": "Inner Plate GS Type", "d": "RD-M8100", "g": "Spare Parts", "t": "2026-12-14"},
       {"c": "Y5RT09000", "n": "Inner Plate GS Type XT", "d": "RD-M8000", "g": "Spare Parts", "t": "2026-12-14"},
-      {"c": "Y3HK26000", "n": "Inner Plate SGS Type", "d": "RD-M6100", "g": "Spare Parts", "t": "2026-12-14"},
       {"c": "Y3FW26000", "n": "Inner Plate SGS Type", "d": "RD-M8100", "g": "Spare Parts", "t": "2026-12-14"},
       {"c": "Y29P98010", "n": "Internal Assembly 140mm", "d": "DH-C6000-2R Black", "g": "Spare Parts", "t": "2026-12-14"},
       {"c": "Y3FJ98010", "n": "Internal Assembly 187mm", "d": "SG-C7000-5D", "g": "Spare Parts", "t": "2026-12-15"},
       {"c": "Y0KW98040", "n": "L.H. Crank Arm 175mm", "d": "FC-EM600", "g": "Spare Parts", "t": "2026-12-14"},
+      {"c": "Y0RS98030", "n": "L.H. Crank Arm Unit 165mm", "d": "FC-R7100", "g": "Spare Parts", "t": "2026-12-16"},
       {"c": "Y0RS98060", "n": "L.H. Crank Arm Unit 175mm", "d": "FC-R7100", "g": "Spare Parts", "t": "2026-12-14"},
       {"c": "Y2SW98040", "n": "L.H. Lock Nut Unit", "d": "HB-M525", "g": "Spare Parts", "t": "2026-12-15"},
       {"c": "Y02M98030", "n": "L.H. Name Plate&Fixing Screw", "d": "ST-4700", "g": "Spare Parts", "t": "2026-12-14"},
@@ -184,6 +184,7 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "EWHRS171FED70B", "n": "Wheel Front RS171", "d": "Clincher Disc Brake Ethru", "g": "Wheels", "t": "2026-12-15"},
       {"c": "EWHR9370C36LFEDB", "n": "Wheel Front WH-R9370-C36-TL", "d": "Tubeless Disc Brake Ethru", "g": "Wheels", "t": "2026-12-14"},
       {"c": "EWHR9370C99LFEDB", "n": "Wheel Front WH-R9370-C99-TL", "d": "Tubeless Disc Brake Ethru", "g": "Wheels", "t": "2026-12-14"},
+      {"c": "EWHMT500REBD7", "n": "Wheel Rear MT500 11s", "d": "Clincher 27.5\\", "g": "Wheels", "t": "2026-12-16"},
       {"c": "EWHMT601LRED7B", "n": "Wheel Rear MT601 12s", "d": "Tubeless 27.5", "g": "Wheels", "t": "2026-12-15"},
       {"c": "EWHRX010RDACB", "n": "Wheel Rear RX010 10/11s", "d": "Clincher Disc Brake QR", "g": "Wheels", "t": "2026-12-15"},
       {"c": "EWHR9370C36LREDB", "n": "Wheel Rear WH-R9370-C36-TL", "d": "Tubeless Disc Brake Ethru", "g": "Wheels", "t": "2026-12-14"}
@@ -192,10 +193,11 @@ window.SHIMANO_TICKER_AUTO = [
   {
     "title": "SHOES: 54 back in stock",
     "link": "shoes.html",
-    "added": "2026-12-15",
+    "added": "2026-12-16",
     "auto": "change",
-    "expires": "2026-12-22",
+    "expires": "2026-12-23",
     "items": [
+      {"c": "ESHRC503MGL01S50000", "n": "Bicycle Shoes RC503", "d": "Black 50.0", "t": "2026-12-16"},
       {"c": "ESHET501WGL01W37000", "n": "Bicycle Shoes SH-ET501", "d": "Women Black 37.0", "t": "2026-12-14"},
       {"c": "ESHET501WGL01W40000", "n": "Bicycle Shoes SH-ET501", "d": "Women Black 40.0", "t": "2026-12-14"},
       {"c": "ESHEX300MGL01S43000", "n": "Bicycle Shoes SH-EX300", "d": "Black 43.0", "t": "2026-12-14"},
@@ -243,7 +245,6 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "ESHXC302MGL01E44000", "n": "Bicycle Shoes XC302", "d": "Black Wide 44.0", "t": "2026-12-14"},
       {"c": "ESHXC302MGM01S44000", "n": "Bicycle Shoes XC302", "d": "Brown 44.0", "t": "2026-12-14"},
       {"c": "ESHXC302MGM01S48000", "n": "Bicycle Shoes XC302", "d": "Brown 48.0", "t": "2026-12-14"},
-      {"c": "ESHXC302MGG13S40000", "n": "Bicycle Shoes XC302", "d": "Ice Gray 40.0", "t": "2026-12-14"},
       {"c": "ESHXC302MGG13S44000", "n": "Bicycle Shoes XC302", "d": "Ice Gray 44.0", "t": "2026-12-14"},
       {"c": "ESHXC503MGL01S40000", "n": "Bicycle Shoes XC503", "d": "Black 40.0", "t": "2026-12-15"},
       {"c": "ESHXC503WGL01W38000", "n": "Bicycle Shoes XC503", "d": "Women Black 38.0", "t": "2026-12-14"},
