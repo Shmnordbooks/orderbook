@@ -223,6 +223,9 @@
     /* events-data.js is only on index.html by default — load it everywhere */
     if (!Array.isArray(window.SHIMANO_EVENTS)) need('events-data.js');
     if (!Array.isArray(window.SHIMANO_TICKER_AUTO)) need('ticker-auto.js');
+    /* the page's own <script src="ticker-data.js"> can come from the browser
+       cache for a while; reload it fresh so new manual lines show at once */
+    need('ticker-data.js');
     if (!pending) finish();
     else setTimeout(finish, 2500); /* never block the ticker on a slow/missing file */
   }
@@ -278,9 +281,11 @@
     var stampFirst = autoFiltered.filter(function(n){ return n.auto === 'stamp'; });
     var autoRest = autoFiltered.filter(function(n){ return n.auto !== 'stamp'; });
     /* lines marked first:true in ticker-data.js (e.g. office hours) open the strip */
+    /* ...and lines marked last:true close it, after everything else */
     var manualFirst = tickerFiltered.filter(function(n){ return n.first === true; });
-    var manualRest = tickerFiltered.filter(function(n){ return n.first !== true; });
-    var items = manualFirst.concat(stampFirst, manualRest, autoRest, eventItems(eventsArr), newsFiltered);
+    var manualLast = tickerFiltered.filter(function(n){ return n.last === true && n.first !== true; });
+    var manualRest = tickerFiltered.filter(function(n){ return n.first !== true && n.last !== true; });
+    var items = manualFirst.concat(stampFirst, manualRest, autoRest, eventItems(eventsArr), newsFiltered, manualLast);
     if (!items.length) return;
 
     var sidebar = document.querySelector('.sidebar');

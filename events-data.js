@@ -39,7 +39,7 @@
    - BHR           : calendar.bh
    - KAZ           : cycling.kz (federation), athletex.kz (Tengri series)
    - UZB           : velosport.uz (federation), ozsport.uz
-   Last checked: 2026-11-25
+   Last checked: 2026-12-09
    ============================================================ */
 /* Email address that receives "Suggest an event" forms from dealers.
    Leave empty ("") to hide the Suggest button. */
@@ -47,30 +47,9 @@ window.SHIMANO_EVENTS_CONTACT = "tuncay.gecim@shimano-eu.com";
 
 /* Date the calendar was last checked — shown as "UPDATED 14 OCT" in the panel header.
    Update together with "Last checked" above on every scan. */
-window.SHIMANO_EVENTS_UPDATED = "2026-11-25";
+window.SHIMANO_EVENTS_UPDATED = "2026-12-09";
 
 window.SHIMANO_EVENTS = [
-  {
-    name: "IRONMAN 70.3 Türkiye",
-    start: "2026-11-01", end: "2026-11-01",
-    city: "Belek, Antalya", country: "TUR",
-    type: "triathlon", label: "IRONMAN 70.3",
-    url: "https://www.ahotu.com/event/ironman-70-3-turkey"
-  },
-  {
-    name: "Khorfakkan Triathlon",
-    start: "2026-11-01", end: "2026-11-01",
-    city: "Khor Fakkan", country: "UAE",
-    type: "triathlon", label: "Triathlon",
-    url: "https://www.hopasports.com/en/event/oceanic-khorfakkan-triathlon-series-race-1-of-2-2"
-  },
-  {
-    name: "Dubai Ride",
-    start: "2026-11-01", end: "2026-11-01",
-    city: "Dubai", country: "UAE",
-    type: "community", label: "Community Ride",
-    url: "https://www.dubairide.com/"
-  },
   {
     name: "Riyadh 100K Road Race",
     start: "2026-11-13", end: "2026-11-13",
@@ -165,13 +144,6 @@ window.SHIMANO_EVENTS = [
     url: "https://athletex.kz/"
   },
   {
-    name: "Khorfakkan Clouds Race",
-    start: "2026-10-31", end: "2026-10-31",
-    city: "Khor Fakkan", country: "UAE",
-    type: "community", label: "Road Race",
-    url: "https://www.hopasports.com/"
-  },
-  {
     name: "Dubai T100",
     start: "2026-11-13", end: "2026-11-15",
     city: "Al Mamzar, Dubai", country: "UAE",
@@ -205,13 +177,6 @@ window.SHIMANO_EVENTS = [
     city: "Sir Bani Yas Island", country: "UAE",
     type: "triathlon", label: "Challenge",
     url: "https://www.ahotu.com/calendar/triathlon/united-arab-emirates"
-  },
-  {
-    name: "Falcon Daman Series R2",
-    start: "2026-11-03", end: "2026-11-03",
-    city: "Hudayriyat, Abu Dhabi", country: "UAE",
-    type: "local", label: "Race Series",
-    url: "https://www.sported.ae/event-type/cycling/"
   },
   {
     name: "Falcon Daman Series R3",
@@ -249,13 +214,6 @@ window.SHIMANO_EVENTS = [
     url: "https://www.ironman.com/races/im703-bahrain"
   },
   {
-    name: "UCI Granfondo Antalya",
-    start: "2026-11-08", end: "2026-11-08",
-    city: "Antalya", country: "TUR",
-    type: "community", label: "UCI Gran Fondo",
-    url: "https://www.ahotu.com/calendar/cycling/turkey"
-  },
-  {
     name: "Falcon Daman Series R5",
     start: "2027-02-02", end: "2027-02-02",
     city: "Hudayriyat, Abu Dhabi", country: "UAE",
@@ -275,13 +233,6 @@ window.SHIMANO_EVENTS = [
     city: "Marrakesh", country: "MAR",
     type: "community", label: "Ultra Ride",
     url: "https://www.ahotu.com/calendar/cycling/morocco"
-  },
-  {
-    name: "Riyadh 60K Road Race",
-    start: "2026-10-30", end: "2026-10-30",
-    city: "Riyadh", country: "KSA",
-    type: "local", label: "Club Race",
-    url: "https://riyadhwheelers.com/race-schedule/"
   },
   {
     name: "Riyadh 25 Mile TT",
@@ -528,20 +479,6 @@ window.SHIMANO_EVENTS = [
     city: "Taroudant", country: "MAR",
     type: "community", label: "Gran Fondo",
     url: "https://www.finishers.com/en/event/atlas-gran-fondo-2"
-  },
-  {
-    name: "Education City Tri #1",
-    start: "2026-11-06", end: "2026-11-06",
-    city: "Education City, Doha", country: "QAT",
-    type: "triathlon", label: "Triathlon",
-    url: "https://qatartriathlon.org/events"
-  },
-  {
-    name: "Trail Seeker MTB Race",
-    start: "2026-11-08", end: "2026-11-08",
-    city: "Dubai", country: "UAE",
-    type: "local", label: "MTB",
-    url: "https://www.premieronline.com/calendar"
   },
   {
     name: "Education City Tri #2",

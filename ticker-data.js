@@ -10,6 +10,7 @@
      publishAt : "YYYY-MM-DD"  bu güne kadar gizli kalır (önceden planla)
      pin       : true          asla otomatik kalkmaz
      first     : true          kayan yazının en başında döner (ör. çalışma saatleri)
+     last      : true          kayan yazının en sonunda döner (ör. önemli duyuru)
      added     : "YYYY-MM-DD"  expires/pin yoksa 21 gün sonra kendiliğinden kalkar
    Not: Stok değişimi ve yaklaşan etkinlik satırları otomatiktir
    (ticker-auto.js, events-data.js) — buraya elle yazılmaz.
