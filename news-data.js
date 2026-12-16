@@ -1,5 +1,11 @@
 const SHIMANO_NEWS = [
   {
+    title: "Shoe Fitting and Cleat Setting",
+    date: "NOVEMBER 12, 2026",
+    excerpt: "Shimano's step-by-step guide to measuring feet, choosing the right shoe size and setting cleat position, with tips for fine-tuning.",
+    link: "https://bike.shimano.com/stories/article/shoe-fitting-cleat-setting.html"
+  },
+  {
     title: "Shimano Releases New EP810 E-Bike System",
     date: "NOVEMBER 6, 2026",
     excerpt: "New EP810 eMTB motor system with 100 Nm torque and a 2.3 kg drive unit, plus the D-FLY+ wireless protocol and a new Shimano Connect app.",
