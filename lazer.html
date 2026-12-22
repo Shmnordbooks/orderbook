@@ -344,6 +344,14 @@
   max-height: none !important;
 }
 .sidebar::-webkit-scrollbar { display: none !important; }
+/* keep the header (logo, date, search) clear of the fixed 160px sidebar */
+@media (min-width: 769px) { body > header, header { padding-left: 184px !important; } }
+/* short screens (14" laptops, tablets): menu rows keep their height and the menu scrolls instead of squashing them */
+body .sidebar > * { flex-shrink: 0 !important; }
+body .sidebar { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin !important; scrollbar-color: #2a3a55 transparent !important; padding-bottom: 60px !important; }
+body .sidebar::-webkit-scrollbar { display: block !important; width: 5px !important; }
+body .sidebar::-webkit-scrollbar-thumb { background: #2a3a55 !important; border-radius: 3px; }
+@media (max-height: 900px) and (pointer: fine) { html body .sidebar .cat-chip, html body .sidebar .sb-chip { padding-top: 4px !important; padding-bottom: 4px !important; margin-top: 1px !important; margin-bottom: 1px !important; } }
 
 /* Ana içerik — sidebar genişliği kadar sola margin */
 .main-content, .catalog-layout, .layout {
@@ -4084,6 +4092,6 @@ window.addEventListener('DOMContentLoaded',()=>{
 var a=document.getElementById('hModels'),b=document.getElementById('hSKUs');if(a)a.textContent=m;if(b)b.textContent=Object.keys(s).length;}catch(e){}})();
 </script>
 <script src="na-guard.js?v=1"></script>
-<script src="xmas.js?v=20261216a"></script>
+<script src="xmas.js?v=20261222a"></script>
 </body>
 </html>

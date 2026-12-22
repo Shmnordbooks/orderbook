@@ -253,7 +253,7 @@
     c.width = W * dpr; c.height = H * dpr; c.style.cssText = 'width:' + W + 'px;height:' + H + 'px;display:block';
     var x = c.getContext('2d'); x.scale(dpr, dpr);
     var R = rng(41);
-    var piles = W < 800 ? [[.03, .97]] : [[.05, .36], [.66, .95]];
+    var piles = W < 800 ? [[-.08, .37], [.63, 1.08]] : [[.05, .36], [.66, .95]];
     /* height fields: 3 layers (back, middle, front), several sine octaves each, faded out at the pile ends */
     function layer(seed, amp, base) {
       var r = rng(seed), oct = [[140, .5], [58, .42], [25, .16], [11, .05]].map(function (o) { return [o[0] * (.8 + r() * .4), o[1], r() * 6.28]; });
@@ -356,6 +356,7 @@
     '#xmasSnow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2147483000;transition:opacity 1.2s ease}' +
     '#xmasToggle{position:fixed;left:14px;bottom:14px;z-index:2147483001;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(4,16,31,.65);color:#fff;font-size:17px;line-height:1;cursor:pointer;opacity:.55;transition:opacity .2s}' +
     '#xmasToggle:hover{opacity:1}' +
+    '@media (min-width:769px){#xmasToggle.beside{left:172px;bottom:46px}}' +
     '#xmasToggle.off{text-decoration:line-through;opacity:.35}' +
     '#xmasTop{position:absolute;left:0;right:0;z-index:2;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.45))}' +
     
@@ -422,6 +423,7 @@
       if (off && c) c.remove(); else if (!off) snow();
     });
     sync();
+    if (document.querySelector('.sidebar') && !document.getElementById('coverPage')) b.classList.add('beside');   /* never cover menu rows */
     document.body.appendChild(b);
   }
 

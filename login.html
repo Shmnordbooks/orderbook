@@ -151,8 +151,8 @@
     'ACTIVE-2026': 'active.png',
     'WHEELS-2026': 'wheels.png',
     'LIMPOPO-2026': 'limpopo.png',
-    'DAKAMUZ-2026': 'dakamuz.jpg',
-    'DAKAMKZ-2026': 'dakamkz.jpg',
+    'DAKAMUZ-2026': 'dakamuz.png',
+    'DAKAMKZ-2026': 'dakamkz.png',
     'CYCLEKOM-2026': 'cyclekom.png',
     'EXTREME-2026': 'extreme.png',
     'EXTERNAL-2026': 'external.png',
@@ -167,7 +167,7 @@
 
   function attempt(){
     var code = input.value.trim().toUpperCase();
-    if (!code){ errEl.textContent = 'Lütfen bir kod girin.'; return; }
+    if (!code){ errEl.textContent = 'Please enter your access code.'; return; }
 
     var match = VALID_CODES.some(function(v){ return v.toUpperCase() === code; });
 
@@ -175,12 +175,13 @@
       sessionStorage.setItem('isAuthenticated', 'true');
       
       // Şifreye ait logoyu sisteme kaydet (eğer logo yoksa boş bırakır)
-      var logo = DEALER_LOGOS[code] || '';
+      var logoKey = Object.keys(DEALER_LOGOS).filter(function(k){ return k.toUpperCase() === code; })[0];
+      var logo = logoKey ? DEALER_LOGOS[logoKey] : '';
       sessionStorage.setItem('dealerLogo', logo);
       
       window.location.href = 'index.html';
     } else {
-      errEl.textContent = 'Geçersiz kod. Lütfen tekrar deneyin.';
+      errEl.textContent = 'Invalid code. Please try again.';
       input.select();
     }
   }
