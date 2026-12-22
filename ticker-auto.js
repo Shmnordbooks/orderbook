@@ -8,6 +8,24 @@ window.SHIMANO_TICKER_AUTO = [
     "auto": "stamp"
   },
   {
+    "title": "SHOES: new – RC903PWR",
+    "link": "shoes.html",
+    "added": "2026-12-22",
+    "auto": "change",
+    "expires": "2026-12-29",
+    "items": [
+      {"c": "ESHRC903PCW01S39000", "n": "Bicycle Shoes RC903PWR", "d": "White 39.0", "t": "2026-12-22"},
+      {"c": "ESHRC903PCW01S40000", "n": "Bicycle Shoes RC903PWR", "d": "White 40.0", "t": "2026-12-22"},
+      {"c": "ESHRC903PCW01S42000", "n": "Bicycle Shoes RC903PWR", "d": "White 42.0", "t": "2026-12-22"},
+      {"c": "ESHRC903PCW01S42500", "n": "Bicycle Shoes RC903PWR", "d": "White 42.5", "t": "2026-12-22"},
+      {"c": "ESHRC903PCW01S43000", "n": "Bicycle Shoes RC903PWR", "d": "White 43.0", "t": "2026-12-22"},
+      {"c": "ESHRC903PCW01S44000", "n": "Bicycle Shoes RC903PWR", "d": "White 44.0", "t": "2026-12-22"},
+      {"c": "ESHRC903PCW01S45000", "n": "Bicycle Shoes RC903PWR", "d": "White 45.0", "t": "2026-12-22"},
+      {"c": "ESHRC903PCW01S45500", "n": "Bicycle Shoes RC903PWR", "d": "White 45.5", "t": "2026-12-22"},
+      {"c": "ESHRC903PCW01S46000", "n": "Bicycle Shoes RC903PWR", "d": "White 46.0", "t": "2026-12-22"}
+    ]
+  },
+  {
     "title": "HARDGOODS: 19 back in stock",
     "link": "hardgoods.html",
     "added": "2026-12-22",
