@@ -8,6 +8,19 @@ window.SHIMANO_TICKER_AUTO = [
     "auto": "stamp"
   },
   {
+    "title": "HARDGOODS: 4 new products added",
+    "link": "hardgoods.html",
+    "added": "2026-12-22",
+    "auto": "change",
+    "expires": "2026-12-29",
+    "items": [
+      {"c": "IFCR9200PXCX40", "n": "Crankset 11-Speed", "d": "FC-R9200PX 54/40T 170mm", "g": "Crankset", "t": "2026-12-22"},
+      {"c": "IRDR8050GS", "n": "Rear Derailleur 11s GS Di2", "d": "RD-R8050 Ultegra", "g": "Dreailleur", "t": "2026-12-22"},
+      {"c": "ISTR8070L", "n": "Shift/Brake Lever L 2s Di2", "d": "ST-R8070 Ultegra", "g": "STI Shifters Sets", "t": "2026-12-22"},
+      {"c": "ISTR8070R", "n": "Shift/Brake Lever R 11s Di2", "d": "ST-R8070 Ultegra", "g": "STI Shifters Sets", "t": "2026-12-22"}
+    ]
+  },
+  {
     "title": "SHOES: new – RC903PWR",
     "link": "shoes.html",
     "added": "2026-12-22",
