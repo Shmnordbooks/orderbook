@@ -8,16 +8,54 @@ window.SHIMANO_TICKER_AUTO = [
     "auto": "stamp"
   },
   {
-    "title": "HARDGOODS: 4 new products added",
+    "title": "HARDGOODS: 22 new products added",
     "link": "hardgoods.html",
     "added": "2026-12-22",
     "auto": "change",
     "expires": "2026-12-29",
     "items": [
+      {"c": "IFCR9200PXCX04", "n": "Crankset 11-Speed", "d": "FC-R9200PX 50/34T 170mm", "g": "Crankset", "t": "2026-12-22"},
+      {"c": "IFCR9200PXDX04", "n": "Crankset 11-Speed", "d": "FC-R9200PX 50/34T 172.5mm", "g": "Crankset", "t": "2026-12-22"},
+      {"c": "IFCR9200PXEX04", "n": "Crankset 11-Speed", "d": "FC-R9200PX 50/34T 175mm", "g": "Crankset", "t": "2026-12-22"},
+      {"c": "IFCR9200PXCX26", "n": "Crankset 11-Speed", "d": "FC-R9200PX 52/36T 170mm", "g": "Crankset", "t": "2026-12-22"},
+      {"c": "IFCR9200PXDX26", "n": "Crankset 11-Speed", "d": "FC-R9200PX 52/36T 172.5mm", "g": "Crankset", "t": "2026-12-22"},
+      {"c": "IFCR9200PXEX26", "n": "Crankset 11-Speed", "d": "FC-R9200PX 52/36T 175mm", "g": "Crankset", "t": "2026-12-22"},
       {"c": "IFCR9200PXCX40", "n": "Crankset 11-Speed", "d": "FC-R9200PX 54/40T 170mm", "g": "Crankset", "t": "2026-12-22"},
+      {"c": "IFCR9200PXDX40", "n": "Crankset 11-Speed", "d": "FC-R9200PX 54/40T 172.5mm", "g": "Crankset", "t": "2026-12-22"},
+      {"c": "IFCR9200PXEX40", "n": "Crankset 11-Speed", "d": "FC-R9200PX 54/40T 175mm", "g": "Crankset", "t": "2026-12-22"},
+      {"c": "IRDM626011LA", "n": "Rear Derailleur 11s", "d": "RD-M6260 Deore", "g": "Dreailleur", "t": "2026-12-22"},
       {"c": "IRDR8050GS", "n": "Rear Derailleur 11s GS Di2", "d": "RD-R8050 Ultegra", "g": "Dreailleur", "t": "2026-12-22"},
+      {"c": "IRDM626012A", "n": "Rear Derailleur 12s", "d": "RD-M6260 Deore", "g": "Dreailleur", "t": "2026-12-22"},
+      {"c": "IRDM926012SGSC", "n": "Rear Derailleur 12s", "d": "RD-M9260 XTR", "g": "Dreailleur", "t": "2026-12-22"},
+      {"c": "IRDM6250SGSA", "n": "Rear Derailleur 12s SGS", "d": "RD-M6250 Deore", "g": "Dreailleur", "t": "2026-12-22"},
+      {"c": "IRDM826012SGSB", "n": "Rear Derailleur 12s SGS", "d": "RD-M8260 Deore XT", "g": "Dreailleur", "t": "2026-12-22"},
+      {"c": "IRDM9250SGSC", "n": "Rear Derailleur 12s SGS", "d": "RD-M9250 XTR", "g": "Dreailleur", "t": "2026-12-22"},
+      {"c": "Y03L98070", "n": "Base Cap and Bolt Left", "d": "SL-M8000", "g": "Spare Parts", "t": "2026-12-22"},
+      {"c": "Y0MAS1000", "n": "Spoke 250mm R.H.", "d": "WH-R9270-C60-HR-TU-F", "g": "Spokes", "t": "2026-12-22"},
       {"c": "ISTR8070L", "n": "Shift/Brake Lever L 2s Di2", "d": "ST-R8070 Ultegra", "g": "STI Shifters Sets", "t": "2026-12-22"},
-      {"c": "ISTR8070R", "n": "Shift/Brake Lever R 11s Di2", "d": "ST-R8070 Ultegra", "g": "STI Shifters Sets", "t": "2026-12-22"}
+      {"c": "ISTR8070R", "n": "Shift/Brake Lever R 11s Di2", "d": "ST-R8070 Ultegra", "g": "STI Shifters Sets", "t": "2026-12-22"},
+      {"c": "ISWM6250IRA", "n": "Shift Switch Right", "d": "SW-M6250-IR Deore", "g": "Switch", "t": "2026-12-22"},
+      {"c": "ISWM6250RA", "n": "Shift Switch Right", "d": "SW-M6250-R Deore", "g": "Switch", "t": "2026-12-22"}
+    ]
+  },
+  {
+    "title": "LAZER: new – Lazer Helmet Verde KC CE-CPSC",
+    "link": "lazer.html",
+    "added": "2026-12-22",
+    "auto": "change",
+    "expires": "2026-12-29",
+    "items": [
+      {"c": "BLC2447892564", "n": "Lazer Helmet Verde KC CE-CPSC", "d": "Matte Fort Knox S-M", "t": "2026-12-22"}
+    ]
+  },
+  {
+    "title": "PRO: new – PRO TEST Stealth Offroad saddl",
+    "link": "pro.html",
+    "added": "2026-12-22",
+    "auto": "change",
+    "expires": "2026-12-29",
+    "items": [
+      {"c": "PRSA0320T", "n": "PRO TEST Stealth Offroad saddl", "d": "Blue 142mm", "g": "saddles", "t": "2026-12-22"}
     ]
   },
   {
