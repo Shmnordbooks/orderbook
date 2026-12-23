@@ -39,7 +39,7 @@
    - BHR           : calendar.bh
    - KAZ           : cycling.kz (federation), athletex.kz (Tengri series)
    - UZB           : velosport.uz (federation), ozsport.uz
-   Last checked: 2026-12-21
+   Last checked: 2026-12-23
    ============================================================ */
 /* Email address that receives "Suggest an event" forms from dealers.
    Leave empty ("") to hide the Suggest button. */
@@ -47,23 +47,9 @@ window.SHIMANO_EVENTS_CONTACT = "tuncay.gecim@shimano-eu.com";
 
 /* Date the calendar was last checked — shown as "UPDATED 14 OCT" in the panel header.
    Update together with "Last checked" above on every scan. */
-window.SHIMANO_EVENTS_UPDATED = "2026-12-21";
+window.SHIMANO_EVENTS_UPDATED = "2026-12-23";
 
 window.SHIMANO_EVENTS = [
-  {
-    name: "World Triathlon Champs",
-    start: "2026-11-13", end: "2026-11-22",
-    city: "Abu Dhabi", country: "UAE",
-    type: "triathlon", label: "World Champs",
-    url: "https://triathlon.org/events/2026-world-triathlon-multisport-championships-abu-dhabi/schedule"
-  },
-  {
-    name: "Spinneys Build-Up Ride 3",
-    start: "2026-11-22", end: "2026-11-22",
-    city: "Al Qudra", country: "UAE",
-    type: "community", label: "Gran Fondo",
-    url: "https://cyclechallenge.ae/"
-  },
   {
     name: "T100 Qatar",
     start: "2026-12-10", end: "2026-12-12",
@@ -86,12 +72,19 @@ window.SHIMANO_EVENTS = [
     url: "https://www.mediaoffice.abudhabi/en/sport/organised-by-abu-dhabi-sports-council-and-empowered-by-ad-ports-group-uae-tour-men-and-uae-tour-women-2027-to-take-place-in-february/"
   },
   {
+    name: "Muscat Classic",
+    start: "2027-01-31", end: "2027-01-31",
+    city: "Muscat", country: "OMN",
+    type: "pro", label: "UCI 1.1",
+    tbc: true,
+    url: "https://www.domestiquecycling.com/en/cycling-races/muscat-classic/2027/"
+  },
+  {
     name: "Tour of Oman",
     start: "2027-02-01", end: "2027-02-05",
     city: "Muscat", country: "OMN",
     type: "pro", label: "UCI ProSeries",
-    tbc: true,
-    url: "https://www.domestiquecycling.com/en/news/alula-tour-cancellation-raises-questions-over-2027-races-in-the-gulf/"
+    url: "https://www.tour-of-oman.com/en"
   },
   {
     name: "IRONMAN 70.3 Oman",
@@ -137,13 +130,6 @@ window.SHIMANO_EVENTS = [
     url: "https://athletex.kz/"
   },
   {
-    name: "Road To Awareness",
-    start: "2026-11-20", end: "2026-11-22",
-    city: "Fujairah", country: "UAE",
-    type: "community", label: "Road Ride",
-    url: "https://www.hopasports.com/"
-  },
-  {
     name: "Saudi Arabia T100",
     start: "2027-04-16", end: "2027-04-17",
     city: "Jeddah", country: "KSA",
@@ -177,13 +163,6 @@ window.SHIMANO_EVENTS = [
     city: "Hudayriyat, Abu Dhabi", country: "UAE",
     type: "local", label: "Race Series",
     url: "https://www.sported.ae/event-type/cycling/"
-  },
-  {
-    name: "Ajman Cycling Race",
-    start: "2026-11-22", end: "2026-11-22",
-    city: "Ajman", country: "UAE",
-    type: "community", label: "Road Race",
-    url: "https://www.ahotu.com/calendar/cycling/united-arab-emirates"
   },
   {
     name: "JAIS Ride",
@@ -319,13 +298,6 @@ window.SHIMANO_EVENTS = [
     url: "https://www.tri247.com/triathlon-news/elite/t50-t100-2027-calendar-initial-announcement"
   },
   {
-    name: "Madinat Zayed Ride",
-    start: "2026-11-22", end: "2026-11-22",
-    city: "Madinat Zayed", country: "UAE",
-    type: "local", label: "Community Race",
-    url: "https://adsc.ae/events/"
-  },
-  {
     name: "Masfout X",
     start: "2026-12-02", end: "2026-12-02",
     city: "Masfout, Ajman", country: "UAE",
@@ -450,13 +422,6 @@ window.SHIMANO_EVENTS = [
     city: "Antalya – Ankara", country: "TUR",
     type: "pro", label: "UCI ProSeries",
     url: "https://cyclinguptodate.com/cycling/2027-uci-calendar-revealed-world-tour-calendar-confirmed-and-a-new-spanish-race-opens-the-season"
-  },
-  {
-    name: "Atlas Gran Fondo",
-    start: "2026-11-21", end: "2026-11-22",
-    city: "Taroudant", country: "MAR",
-    type: "community", label: "Gran Fondo",
-    url: "https://www.finishers.com/en/event/atlas-gran-fondo-2"
   },
   {
     name: "Education City Tri #2",
