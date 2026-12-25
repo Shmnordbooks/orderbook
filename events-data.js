@@ -39,7 +39,7 @@
    - BHR           : calendar.bh
    - KAZ           : cycling.kz (federation), athletex.kz (Tengri series)
    - UZB           : velosport.uz (federation), ozsport.uz
-   Last checked: 2026-12-23
+   Last checked: 2026-12-25
    ============================================================ */
 /* Email address that receives "Suggest an event" forms from dealers.
    Leave empty ("") to hide the Suggest button. */
@@ -47,7 +47,7 @@ window.SHIMANO_EVENTS_CONTACT = "tuncay.gecim@shimano-eu.com";
 
 /* Date the calendar was last checked — shown as "UPDATED 14 OCT" in the panel header.
    Update together with "Last checked" above on every scan. */
-window.SHIMANO_EVENTS_UPDATED = "2026-12-23";
+window.SHIMANO_EVENTS_UPDATED = "2026-12-25";
 
 window.SHIMANO_EVENTS = [
   {
@@ -76,8 +76,7 @@ window.SHIMANO_EVENTS = [
     start: "2027-01-31", end: "2027-01-31",
     city: "Muscat", country: "OMN",
     type: "pro", label: "UCI 1.1",
-    tbc: true,
-    url: "https://www.domestiquecycling.com/en/cycling-races/muscat-classic/2027/"
+    url: "https://timesofoman.com/article/180667-tour-of-oman-2027-set-for-february-1-5-with-summit-finish-at-jabal-akhdar-1"
   },
   {
     name: "Tour of Oman",
