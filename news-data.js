@@ -1,5 +1,11 @@
 const SHIMANO_NEWS = [
   {
+    title: "EPIC 2026: You Were Epic - Shimano Season Recap",
+    date: "DECEMBER 18, 2026",
+    excerpt: "Shimano looks back on its 2026 season, from major race wins to the new DURA-ACE C50 wheel, with a recap video.",
+    link: "https://bike.shimano.com/en-NA/stories/article/epic-2026-you-were-epic.html"
+  },
+  {
     title: "Shimano Releases New EP810 E-Bike System",
     date: "NOVEMBER 6, 2026",
     excerpt: "New EP810 eMTB motor system with 100 Nm torque and a 2.3 kg drive unit, plus the D-FLY+ wireless protocol and a new Shimano Connect app.",
