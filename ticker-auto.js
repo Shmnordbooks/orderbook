@@ -2,13 +2,13 @@
    Replaced on every stock update push. */
 window.SHIMANO_TICKER_AUTO = [
   {
-    "title": "Stock updated: 25 Dec 2026",
-    "added": "2026-12-25",
-    "expires": "2027-01-01",
+    "title": "Stock updated: 28 Dec 2026",
+    "added": "2026-12-28",
+    "expires": "2027-01-04",
     "auto": "stamp"
   },
   {
-    "title": "HARDGOODS: 25 back in stock",
+    "title": "HARDGOODS: 23 back in stock",
     "link": "hardgoods.html",
     "added": "2026-12-25",
     "auto": "change",
@@ -16,12 +16,10 @@ window.SHIMANO_TICKER_AUTO = [
     "items": [
       {"c": "EBBUN300B17X", "n": "Bottom Bracket BSA 117.5/68mm", "d": "BB-UN300 Square", "g": "Bottom Bracket", "t": "2026-12-25"},
       {"c": "EBLMT401RLL", "n": "Brake Lever Right 2-fgr Black", "d": "BL-MT401 Disc Brake", "g": "Brake Sets", "t": "2026-12-24"},
-      {"c": "EBRRS305F4RF", "n": "Disc Brake Caliper Mech Front", "d": "BR-RS305", "g": "Brake Sets", "t": "2026-12-21"},
       {"c": "IMT8051JRRDRA170", "n": "Disc Brake Set Rear Black", "d": "BL-M9200(R), BR-MT805(R)", "g": "Brake Sets", "t": "2026-12-22"},
       {"c": "EMT4104JRRXRA170", "n": "Disc Brake Set Rear Black", "d": "BL-UR405(R), BR-MT410(R)", "g": "Brake Sets", "t": "2026-12-24"},
       {"c": "EBRC6001RCB", "n": "Roller Brake Rear", "d": "BR-C6001 Nexusw/7.2mmWashBC3/8", "g": "Brake Sets", "t": "2026-12-24"},
       {"c": "EBRC6001RDB", "n": "Roller Brake Rear", "d": "BR-C6001 Nexusw/9.7mmWashBC3/8", "g": "Brake Sets", "t": "2026-12-24"},
-      {"c": "ICSHG4009125", "n": "Cassette 9 Speed 11-25T", "d": "CS-HG400 Alivio", "g": "Cassettes", "t": "2026-12-21"},
       {"c": "IFCR9200PXEX04", "n": "Crankset 11-Speed", "d": "FC-R9200PX 50/34T 175mm", "g": "Crankset", "t": "2026-12-25"},
       {"c": "EFCU20011CB0X", "n": "Crankset 7/8-Speed", "d": "FC-U2001-1 40T 170mm w/o CG", "g": "Crankset", "t": "2026-12-24"},
       {"c": "EFCU60001CXA2", "n": "Crankset 9/10/11-Speed", "d": "FC-U6000-1 32T 170mm", "g": "Crankset", "t": "2026-12-24"},
@@ -86,7 +84,7 @@ window.SHIMANO_TICKER_AUTO = [
     ]
   },
   {
-    "title": "SHOES: 104 back in stock",
+    "title": "SHOES: 103 back in stock",
     "link": "shoes.html",
     "added": "2026-12-24",
     "auto": "change",
@@ -193,7 +191,6 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "ESHXC903MCW01E44000", "n": "Bicycle Shoes XC903", "d": "White Wide 44.0", "t": "2026-12-24"},
       {"c": "ESHXC903MCW01E45000", "n": "Bicycle Shoes XC903", "d": "White Wide 45.0", "t": "2026-12-22"},
       {"c": "ESMSHRX910MPOL01000", "n": "RX910 Pontoon", "d": "Black", "t": "2026-12-22"},
-      {"c": "ECWFARWYS13UL0105", "n": "S-Phyre Half Size Cover", "d": "Black M (Size 40-41)", "t": "2026-12-21"},
       {"c": "ESMSHMT33CC", "n": "Shoe Cleats Cap & Bolts", "d": "Black One Size Fits All", "t": "2026-12-22"},
       {"c": "ICLSL120", "n": "Shoe Cleats SPD-SLR CL-SL120", "d": "Road Blue 2 Degr. Clearance", "t": "2026-12-22"}
     ]
@@ -237,14 +234,13 @@ window.SHIMANO_TICKER_AUTO = [
     ]
   },
   {
-    "title": "LAZER: back in stock – Lazer Helmet Compact KC CE-CPS, Lazer Helmet Gekko KC CE-CPSC",
+    "title": "LAZER: back in stock – Lazer Helmet Compact KC CE-CPS",
     "link": "lazer.html",
     "added": "2026-12-22",
     "auto": "change",
     "expires": "2026-12-29",
     "items": [
-      {"c": "BLC2747894307", "n": "Lazer Helmet Compact KC CE-CPS", "d": "Matte Clay M-L", "t": "2026-12-22"},
-      {"c": "BLC2747894573", "n": "Lazer Helmet Gekko KC CE-CPSC", "d": "Black XS", "t": "2026-12-21"}
+      {"c": "BLC2747894307", "n": "Lazer Helmet Compact KC CE-CPS", "d": "Matte Clay M-L", "t": "2026-12-22"}
     ]
   }
 ];
