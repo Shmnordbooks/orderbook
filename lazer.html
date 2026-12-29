@@ -317,6 +317,27 @@
 
 
   /* Lazer-specific overrides */
+  /* Colours sit side by side: a colour is as wide as its number of sizes, so
+     one-size colours share a row instead of taking a full row each. */
+  .clr-flow { --cols: 4; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 8px 10px; align-items: start; padding-top: 6px; }
+  .clr-block { min-width: 0; grid-column: 1 / -1; }
+  .clr-flow .items-grid { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 5px 10px; padding-top: 5px; }
+  .clr-block.n1 { grid-column: span 1; }
+  .clr-block.n1 .items-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .clr-block .color-group-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .clr-flow .item-desc { white-space: normal; overflow: visible; line-height: 1.25; } /* never cut the size off */
+  @media (min-width: 421px) {
+    .clr-block.n2 { grid-column: span 2; }
+    .clr-block.n2 .items-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1081px) {
+    .clr-block.n3 { grid-column: span 3; }
+    .clr-block.n3 .items-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 1349px) { .clr-flow { --cols: 3; } }
+  @media (max-width: 1080px) { .clr-flow { --cols: 2; } }
+  @media (min-width: 769px) and (max-width: 820px) { .clr-flow .item-row { gap: 5px; } .clr-flow .qty-input { width: 46px; } }
+  @media (max-width: 420px) { .clr-flow { --cols: 1; } }
   .lazer-logo-img { height: 32px; vertical-align: middle; }
 
 
@@ -3516,10 +3537,12 @@ function render(){
         }
 
         var colors=md.colors||{};
+        cHTML+='<div class="clr-flow">';
         Object.keys(colors).forEach(function(clr){
           var items=colors[clr].filter(function(it){return !sT||it.sku.toLowerCase().includes(sT)||it.desc1.toLowerCase().includes(sT)||it.desc2.toLowerCase().includes(sT)||mn.toLowerCase().includes(sT);});
           if(!items.length)return;
-          cHTML+='<div class="color-group-label" style="'+getColorStyle(clr)+'">'+clr+'</div>';
+          cHTML+='<div class="clr-block n'+Math.min(items.length,4)+'">';
+          cHTML+='<div class="color-group-label" style="'+getColorStyle(clr)+'" title="'+clr.replace(/"/g,'&quot;')+'">'+clr+'</div>';
           cHTML+='<div class="items-grid">';
           items.forEach(function(it){
             var inC=oMap[it.sku];
@@ -3536,8 +3559,9 @@ function render(){
             cHTML+='<input type="number" class="qty-input" min="0" step="1" value="'+(inC?inC.qty:0)+'" data-has-value="'+(hasVal?'true':'false')+'" data-sku="'+it.sku+'" data-model="'+mn.replace(/\'/g,"&apos;")+'" data-desc="'+it.desc2.replace(/\'/g,"&apos;")+'" data-price="'+(parseFloat(p)||0)+'" data-desc1="'+(it.desc1||"").replace(/\'/g,"&apos;")+'" onchange="handleQty(this)" onclick="event.stopPropagation()">';
             cHTML+='</div>';
           });
-          cHTML+='</div>';
+          cHTML+='</div></div>'; // items-grid + clr-block
         });
+        cHTML+='</div>'; // clr-flow
         cHTML+='</div>';
       }
       cHTML+='</div>'; // close model-card
