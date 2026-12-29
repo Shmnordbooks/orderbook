@@ -676,6 +676,22 @@ html.light .sidebar a:hover {
 }
 </style>
 <link rel="stylesheet" href="gallery-zoom.css?v=20261229a">
+<style>
+/* Lazer cover: heritage block */
+#lzHeritage{max-width:520px;margin:0 0 44px}
+#lzHeritage .lzh-eyebrow{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:.35em;text-transform:uppercase;color:#0082CA;margin-bottom:8px}
+#lzHeritage .lzh-title{font-family:'Barlow Condensed',sans-serif;font-size:30px;font-weight:800;color:#fff;line-height:1.05;margin-bottom:12px}
+#lzHeritage .lzh-text{font-family:'Barlow',sans-serif;font-size:14px;line-height:1.6;color:rgba(255,255,255,.72);margin:0 0 20px}
+#lzHeritage .lzh-line{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(255,255,255,.14)}
+#lzHeritage .lzh-step{padding:12px 12px 0 0;position:relative}
+#lzHeritage .lzh-step:before{content:'';position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:#0082CA}
+#lzHeritage .lzh-step b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:800;color:#fff;line-height:1.1}
+#lzHeritage .lzh-step span{display:block;font-family:'Barlow',sans-serif;font-size:11.5px;line-height:1.35;color:rgba(255,255,255,.55);margin-top:3px}
+@media (max-width:1100px){#lzHeritage{max-width:440px}#lzHeritage .lzh-text{font-size:13px}}
+@media (max-width:760px){#lzHeritage .lzh-line{grid-template-columns:repeat(2,1fr);row-gap:10px}#lzHeritage .lzh-title{font-size:24px}#lzHeritage{margin-bottom:28px}}
+html.light #lzHeritage .lzh-title,html.light #lzHeritage .lzh-step b{color:#fff}
+</style>
+<style>/* Order Summary count on the cart icon (narrow sidebar) */:has(> #sharedCartBadge),:has(> #summaryBadge),:has(> #oBdg){position:relative}#sharedCartBadge,#summaryBadge,#oBdg{position:absolute!important;left:15px!important;top:0!important;margin:0!important;min-width:15px!important;height:15px!important;padding:0 4px!important;font-size:9px!important;line-height:15px!important;border-radius:8px!important;justify-content:center;align-items:center;box-shadow:0 0 0 2px var(--sidebar-bg,#0d1117);pointer-events:none}</style>
 </head>
 <body data-catalog="lazer">
 <!-- ═══════════════════════════════════════════════════════════
@@ -900,6 +916,18 @@ html.light .sidebar a:hover {
         "></div>
         <!-- Content -->
         <div style="position: relative; z-index: 2; padding: 48px 52px; width: 100%;">
+          <!-- Lazer heritage -->
+          <div id="lzHeritage" lang="en">
+            <div class="lzh-eyebrow">Since 1919 &middot; Belgium</div>
+            <div class="lzh-title">The world&rsquo;s oldest helmet brand</div>
+            <p class="lzh-text">Lazer began in 1919, when the Lacroix brothers opened a small workshop in Nivelles, Belgium, making leather caps and gloves for early motorcyclists and pilots. More than a century later, the same craft and curiosity go into every Lazer helmet &mdash; from lightweight, well-ventilated road designs to today&rsquo;s KinetiCore range.</p>
+            <div class="lzh-line">
+              <div class="lzh-step"><b>1919</b><span>Founded in Nivelles</span></div>
+              <div class="lzh-step"><b>1980</b><span>The Lazer name is born</span></div>
+              <div class="lzh-step"><b>2016</b><span>Joins the Shimano family</span></div>
+              <div class="lzh-step"><b>Today</b><span>Designed in Belgium, ridden in 50+ countries</span></div>
+            </div>
+          </div>
           <div id="coverOrderBookLabel" style="font-family:'Barlow Condensed',sans-serif; font-size:12px; font-weight:700; letter-spacing:0.35em; text-transform:uppercase; color:#0082CA; margin-bottom:10px;">Order Book &mdash; April 2026</div>
           <h1 style="font-family:'Barlow Condensed',sans-serif; font-size:80px; font-weight:900; color:#fff; letter-spacing:-0.02em; line-height:0.95; margin:0 0 24px 0; text-shadow: 0 2px 24px rgba(0,0,0,0.5);">LAZER<br><span style="color:#0082CA;">HELMETS</span></h1>
           <div style="width:60px; height:3px; background:#0082CA; border-radius:2px; margin-bottom:28px;"></div>
