@@ -29,7 +29,7 @@
     --bg: #0a0a0f; --surface: #111118; --card: #16161f;
     --border: #1e1e2e; --border-hover: #2a2a3e;
     --accent: #e8003d; --accent2: #ff6b00; --gold: #c9a84c;
-    --text: #e8e8f0; --text-muted: #6b6b82; --text-dim: #3a3a52;
+    --text: #e8e8f0; --text-muted: #a9a9be; --text-dim: #8c8ca6;
     --avail: #00c896; --etd: #ff9500; --unavail: #ff3b5c;
     --avail-bg: rgba(0,200,150,0.08); --etd-bg: rgba(255,149,0,0.08); --unavail-bg: rgba(255,59,92,0.08);
     --shimano-blue: #0082CA;
@@ -614,6 +614,7 @@ html.light .sidebar a:hover {
 }
 </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<link rel="stylesheet" href="gallery-zoom.css?v=20261229a">
 </head>
 <body data-catalog="pedals">
 <!-- ═══════════════════════════════════════════════════════════
@@ -1117,7 +1118,7 @@ function buildGallery(group, images) {
 
 function setGalImg(group, idx) {
   const mainImg = document.getElementById('gal-mainimg-' + group);
-  const thumbs = document.querySelectorAll('#gal-' + group + ' .model-gallery-thumb');
+  const thumbs = document.getElementById('gal-' + group).querySelectorAll('.model-gallery-thumb');
   if (!mainImg || !thumbs.length) return;
   mainImg.src = thumbs[idx].dataset.src;
   thumbs.forEach((t, i) => t.classList.toggle('active', i === idx));
@@ -1835,6 +1836,8 @@ window.addEventListener('DOMContentLoaded', function() {
   setTimeout(stagger, 800);
 })();
 </script>
+<script src="photo-follow.js?v=20261229a"></script>
+<script src="best-sellers.js?v=20261229d"></script>
 <script src="na-guard.js?v=1"></script>
 <script src="xmas.js?v=20261222a"></script>
 </body>

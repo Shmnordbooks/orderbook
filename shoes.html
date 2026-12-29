@@ -35,8 +35,8 @@
     --accent2: #ff6b00;
     --gold: #c9a84c;
     --text: #e8e8f0;
-    --text-muted: #6b6b82;
-    --text-dim: #3a3a52;
+    --text-muted: #a9a9be;
+    --text-dim: #8c8ca6;
     --avail: #00c896;
     --etd: #ff9500;
     --unavail: #ff3b5c;
@@ -665,6 +665,7 @@ html.light .sidebar a:hover {
 }
 </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<link rel="stylesheet" href="gallery-zoom.css?v=20261229a">
 </head>
 <body data-catalog="shoes">
 <!-- ════════════════════════════════════════════════════════
@@ -13317,7 +13318,7 @@ function setGalImg(group, idx) {
   const mainImg = document.getElementById('gal-mainimg-' + group);
   if (!mainImg || !allImgs[idx]) return;
   mainImg.src = allImgs[idx];
-  const thumbs = document.querySelectorAll(`#gal-${group} .model-gallery-thumb`);
+  const thumbs = document.getElementById('gal-' + group).querySelectorAll('.model-gallery-thumb');
   thumbs.forEach(t => t.classList.toggle('active', parseInt(t.dataset.gidx) === idx));
   // Update lightbox click index
   const mainDiv = document.getElementById('gal-main-' + group);
@@ -13965,6 +13966,8 @@ window.addEventListener('DOMContentLoaded', function() {
 <script src="news-data.js"></script>
 <script src="ticker-data.js"></script>
 <script src="news-ticker.js"></script>
+<script src="photo-follow.js?v=20261229a"></script>
+<script src="best-sellers.js?v=20261229d"></script>
 <script src="na-guard.js?v=1"></script>
 <script>
 /* ── Gallery duplicate-photo filter ──

@@ -37,8 +37,8 @@
     --accent2: #ff6b00;
     --gold: #c9a84c;
     --text: #e8e8f0;
-    --text-muted: #6b6b82;
-    --text-dim: #3a3a52;
+    --text-muted: #a9a9be;
+    --text-dim: #8c8ca6;
     --avail: #00c896;
     --etd: #ff9500;
     --unavail: #ff3b5c;
@@ -132,7 +132,7 @@
   .model-gallery-main img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.25s; }
   .model-gallery-main img:hover { transform: scale(1.04); }
   .model-gallery-colors { display: flex; flex-direction: column; gap: 4px; }
-  .color-group-label { font-family:'Barlow Condensed',sans-serif; font-size:10px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-muted); padding:1px 0; border-bottom:1px solid var(--border); margin-top:2px; }
+  .color-group-label { font-family:'Barlow Condensed',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-muted); padding:1px 0; border-bottom:1px solid var(--border); margin-top:2px; }
   .color-group-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
   .model-gallery-thumb { width: 68px; height: 50px; border-radius: 6px; overflow: hidden; background: var(--surface); border: 1px solid var(--border); cursor: pointer; flex-shrink: 0; transition: border-color 0.15s; }
   .model-gallery-thumb img { width: 100%; height: 100%; object-fit: contain; }
@@ -636,6 +636,66 @@ html.light .sidebar a:hover {
 }
 </style>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+/* RIDESCAPE lens guide */
+#lensGuide{margin:0 0 18px;border:1px solid var(--border,#1e2a3a);border-radius:12px;background:var(--surface,#11161f);overflow:hidden}
+#lensGuide summary{list-style:none;cursor:pointer;padding:12px 16px;font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text,#e8e8f0);display:flex;align-items:center;gap:8px}
+#lensGuide summary::-webkit-details-marker{display:none}
+#lensGuide .lg-k{color:#22b8d6;letter-spacing:.18em}
+#lensGuide .lg-sub{font-family:'Barlow',sans-serif;font-size:13px;font-weight:400;letter-spacing:0;text-transform:none;opacity:.85}
+#lensGuide .lg-tg{margin-left:auto;font-size:12px;opacity:.85}
+#lensGuide .lg-tg:after{content:'Hide \25B4'}
+#lensGuide:not([open]) .lg-tg:after{content:'Show \25BE'}
+#lensGuide .lg-grid,#lensBar .lg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;padding:2px 14px 12px}
+#lensGuide .lg-card,#lensBar .lg-card{border:1px solid var(--border,#1e2a3a);border-radius:10px;padding:11px 12px;background:rgba(255,255,255,.02);display:flex;flex-direction:column;gap:5px}
+#lensGuide .lg-top,#lensBar .lg-top{display:flex;align-items:center;gap:9px}
+#lensGuide .lg-top>div,#lensBar .lg-top>div{min-width:0;flex:1}
+#lensGuide .lg-sw,#lensBar .lg-sw{width:30px;height:18px;border-radius:9px 9px 12px 12px;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+#lensGuide .lg-name,#lensBar .lg-name{font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:800;color:var(--text,#fff);line-height:1}
+#lensGuide .lg-code,#lensBar .lg-code{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;color:#22b8d6;white-space:nowrap;margin-top:2px}
+#lensGuide .lg-vlt,#lensBar .lg-vlt{margin-left:auto;text-align:right;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:800;line-height:1.05;color:var(--text,#fff);opacity:.85;white-space:nowrap}
+#lensGuide .lg-use,#lensBar .lg-use{font-family:'Barlow',sans-serif;font-size:12.5px;line-height:1.4;color:var(--text,#e8e8f0);opacity:.95}
+#lensGuide .lg-in,#lensBar .lg-in{font-family:'Barlow',sans-serif;font-size:11px;line-height:1.35;color:var(--text,#e8e8f0);opacity:.8}
+@media (max-width:760px){#lensGuide .lg-sub{display:none}}
+/* lens type chip: same colours as the lens guide */
+.lens-chip{display:inline-flex;align-items:center;gap:6px;width:max-content;max-width:100%;padding:3px 9px 3px 5px;border-radius:20px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);font-family:'Barlow Condensed',sans-serif;letter-spacing:.03em;text-transform:none;line-height:1.1;white-space:nowrap}
+.lens-chip .lens-sw{width:20px;height:12px;border-radius:6px 6px 8px 8px;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.lens-chip b{font-size:13px;font-weight:800;color:var(--text,#fff);text-transform:uppercase;letter-spacing:.05em}
+.lens-chip i{font-size:12px;font-style:normal;font-weight:500;color:var(--text,#fff);opacity:.8}
+.item-info .lens-chip{margin-top:4px}
+.item-info .lens-chip i{display:none}
+.item-row .item-code{white-space:normal;overflow-wrap:anywhere}
+@media (max-width:768px){.model-gallery-colors{flex:1 1 0!important;width:auto!important;max-width:none!important;min-width:0!important}.color-group-label.has-lens .lens-chip i{display:none}.lens-code{margin-left:0}}
+.color-group-label.has-lens{display:flex;flex-wrap:wrap;align-items:center;gap:4px 9px;padding:3px 0 5px;margin-top:6px;font-size:13px;letter-spacing:.05em}
+.lens-code{margin-left:auto;font-size:11.5px;font-weight:600;color:var(--text-muted)}
+html.light .lens-chip{background:rgba(0,0,0,.04);border-color:rgba(0,0,0,.14)}
+/* lens info box on hover / tap / keyboard focus */
+.lens-chip[data-lens]{cursor:help}
+.lens-chip[data-lens]:hover,.lens-chip[data-lens]:focus-visible{border-color:#22b8d6;outline:none}
+#lensTip{position:fixed;z-index:9000;left:0;top:0;width:max-content;max-width:min(270px,calc(100vw - 20px));padding:10px 13px;border-radius:10px;background:#1d2532;border:1px solid #22b8d6;box-shadow:0 10px 26px rgba(0,0,0,.55);color:#fff;font-family:'Barlow',sans-serif;font-size:13.5px;line-height:1.4;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .12s,visibility .12s}
+#lensTip.on{opacity:1;visibility:visible}
+#lensTip b{display:block;margin-bottom:3px;font-family:'Barlow Condensed',sans-serif;font-size:13px;letter-spacing:.05em;color:#5fd3ea}
+/* slim lens bar: takes over at the top once the guide has scrolled away */
+#lensBar{position:sticky;top:var(--lb-top,64px);height:0;z-index:90}
+#lensBar .lb-in{position:absolute;left:0;right:0;top:0;background:var(--surface,#11161f);border:1px solid var(--border,#1e2a3a);border-top:0;border-radius:0 0 12px 12px;box-shadow:0 10px 24px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .18s,transform .18s,visibility .18s}
+#lensBar.on .lb-in{opacity:1;visibility:visible;transform:none}
+#lensBar .lb-row{display:flex;align-items:center;gap:8px;padding:7px 10px}
+#lensBar .lb-chips{display:flex;flex:1;min-width:0;gap:6px;justify-content:space-between;overflow-x:auto;scrollbar-width:none}
+#lensBar .lb-chips::-webkit-scrollbar{display:none}
+#lensBar .lens-chip{flex:0 0 auto;max-width:none}
+#lensBar .lens-chip em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--text,#fff);opacity:.75}
+#lensBar .lb-more{flex:0 0 auto;cursor:pointer;background:none;border:1px solid rgba(34,184,214,.5);border-radius:20px;color:#22b8d6;font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 11px}
+#lensBar .lb-more:after{content:' \25BE'}
+#lensBar.full .lb-more:after{content:' \25B4'}
+#lensBar .lb-full{display:none;max-height:60vh;overflow-y:auto;padding-top:4px}
+#lensBar.full .lb-full{display:block}
+@media (max-width:1500px){#lensBar .lens-chip em{display:none}}
+@media (max-width:1150px){#lensBar .lens-chip i{display:none}}
+@media (max-width:768px){#lensBar .lb-chips{justify-content:flex-start}}
+@media (prefers-reduced-motion:reduce){#lensBar .lb-in{transition:none}}
+#lensGuide .lg-note{padding:0 16px 12px;font-family:'Barlow',sans-serif;font-size:12px;opacity:.8;color:var(--text,#e8e8f0)}
+</style>
+<link rel="stylesheet" href="gallery-zoom.css?v=20261229a">
 </head>
 <body data-catalog="eyewear">
 <!-- ═══════════════════════════════════════════════════════════
@@ -901,6 +961,16 @@ html.light .sidebar a:hover {
       </div>
     </div>
     <div class="results-info" id="resultsInfo"></div>
+    <!-- RIDESCAPE lens guide (dealer help: which lens for which ride) -->
+    <details id="lensGuide" lang="en" open>
+      <summary><span class="lg-k">RIDESCAPE</span> Lens guide <span class="lg-sub">&mdash; which lens for which ride?</span><span class="lg-tg"></span></summary>
+      <div class="lg-grid" id="lensGuideGrid"></div>
+      <div class="lg-note">VLT = visible light transmission: the lower the %, the darker the lens. &ldquo;In this book&rdquo; lists the frames in this order book that are offered with, or take a spare, lens of that type.</div>
+    </details>
+    <div id="lensBar" lang="en" aria-hidden="true"><div class="lb-in">
+      <div class="lb-row"><div class="lb-chips" id="lensBarChips"></div><button type="button" class="lb-more" id="lensBarMore" aria-expanded="false">Details</button></div>
+      <div class="lb-full"><div class="lg-grid"></div></div>
+    </div></div>
     <div id="catalogContent"></div>
   </main>
 
@@ -946,6 +1016,24 @@ html.light .sidebar a:hover {
 </div>
 
 <script>
+// RIDESCAPE lens types. The type is part of the item code: ECEEQNX5[TR]W02, spare lens ...RS[TR]
+const EYE_LENSES = [
+  {code:'BR',short:'Sunny road',name:'Bright',vlt:'13%',use:'Bright, sunny road rides — glare-free.',sw:'linear-gradient(135deg,#b23a7a,#e0702d)'},
+  {code:'AR',short:'Road & gravel',name:'All-Road',vlt:'14%',use:'Road and gravel, sun or cloud. Blue multi-layer mirror.',sw:'linear-gradient(135deg,#1f4fb8,#3aa0e8)'},
+  {code:'RD',short:'Everyday road',name:'Road',vlt:'22%',use:'Everyday road riding — spot road hazards, less eye strain.',sw:'linear-gradient(135deg,#7a3fb0,#d24b8a)'},
+  {code:'TR',short:'MTB & shade',name:'Trail',vlt:'38%',use:'MTB and shaded trails — in and out of the shade.',sw:'linear-gradient(135deg,#c9703a,#e8b04a)'},
+  {code:'CL',short:'Low light',name:'Cloudy',vlt:'',use:'Dim, cloudy and low-light days.',sw:'linear-gradient(135deg,#d9a14a,#f2d27a)'},
+  {code:'PH',short:'Changing light',name:'Photo&shy;chromic',vlt:'17–85%',use:'Changing light — darkens in sun, clears in shade.',sw:'linear-gradient(135deg,#3b3f46,#a9aeb6)'}
+];
+function lensOf(code) {
+  const m = /^ECE[A-Z]+\d(BR|AR|RD|TR|CL|PH)[A-Z]\d/.exec(code || '') || /^ESMCELS.*RS(BR|AR|RD|TR|CL)$/.exec(code || '');
+  return m ? EYE_LENSES.find(l => l.code === m[1]) : null;
+}
+function lensChip(code) {
+  const l = lensOf(code);
+  return l ? `<span class="lens-chip" data-lens="${l.code}"><span class="lens-sw" style="background:${l.sw}"></span><b>${l.name}</b><i>${l.short}</i></span>` : '';
+}
+
 const EYEWEAR_DATA = [{"group": "S-PHYRE SL", "cat": "PERFORMANCE", "name": "S-PHYRE SL Ridescape Eyewear", "items": [       {"code":"ECESPSL2RDL32", "desc1": "Shimano Eyewear SPSL2", "desc2": "Black Sapphire", "status":"available", "etd":"", "group": "S-PHYRE SL"}, {"code":"ECESPSL2RDW13", "desc1": "Shimano Eyewear SPSL2", "desc2": "Matte Crystal", "status":"available", "etd":"", "group": "S-PHYRE SL"}, {"code":"ECESPSL2ARL32", "desc1": "Shimano Eyewear SPSL2AR", "desc2": "Black Sapphire", "status":"available", "etd":"", "group": "S-PHYRE SL"}, {"code":"ECESPSL2BRL32", "desc1": "Shimano Eyewear SPSL2BR", "desc2": "Black Sapphire", "status":"available", "etd":"", "group": "S-PHYRE SL"}]}, {"group": "EQUINOX", "cat": "SPORT", "name": "Equinox Ridescape Eyewear", "items": [    {"code":"ECEEQNX5RDL02", "desc1": "Equinox Eyewear CE-EQNX5", "desc2": "Matte Black Ridescape RD", "status":"available", "etd":"", "group": "EQUINOX"},     {"code":"ESMCELSEQNX5000RSAR", "desc1": "Ridescape Lens EQNX5", "desc2": "Ridescape All Road", "status":"available", "etd":"", "group": "EQUINOX"}, {"code":"ESMCELSEQNX5000RSBR", "desc1": "Ridescape Lens EQNX5", "desc2": "Ridescape Bright", "status":"available", "etd":"", "group": "EQUINOX"}, {"code":"ESMCELSEQNX5000RSCL", "desc1": "Ridescape Lens EQNX5", "desc2": "Ridescape Cloudy", "status":"available", "etd":"", "group": "EQUINOX"}, {"code":"ESMCELSEQNX5000RSTR", "desc1": "Ridescape Lens EQNX5", "desc2": "Ridescape Trail", "status":"etd", "etd":"2027-03-08", "group": "EQUINOX"}, {"code":"ECEEQNX5TRW02", "desc1": "Shimano Eyewear CE-EQNX5TR", "desc2": "Matte White", "status":"available", "etd":"", "group": "EQUINOX"}, {"code":"ECEEQNX5TRP25", "desc1": "Shimano Eyewear CE-EQNX5TR", "desc2": "Transparent Lilac", "status":"available", "etd":"", "group": "EQUINOX"}, {"code":"ECEEQNX5RDW02", "desc1": "Shimano Eyewear EQNX5", "desc2": "Matte White", "status":"etd", "etd":"2027-03-08", "group": "EQUINOX"}, {"code":"ECEEQNX5ARL02", "desc1": "Shimano Eyewear EQNX5AR", "desc2": "Matte Black", "status":"etd", "etd":"2027-03-08", "group": "EQUINOX"}, {"code":"ECEEQNX5BRL02", "desc1": "Shimano Eyewear EQNX5AR", "desc2": "Matte Black", "status":"available", "etd":"", "group": "EQUINOX"}, {"code":"ECEEQNX5ARG36", "desc1": "Shimano Eyewear EQNX5AR", "desc2": "Mineral Gray", "status":"etd", "etd":"2027-03-08", "group": "EQUINOX"}, {"code":"ESMCELSEQNX5000PCCL", "desc1": "Spare Lens EQNX5", "desc2": "PC Clear Lens", "status":"available", "etd":"", "group": "EQUINOX"}]}, {"group": "TECHNIUM", "cat": "SPORT", "name": "Technium Ridescape Eyewear", "items": [    {"code":"ECETCNM2RDL02", "desc1": "Technium Eyewear CE-TCNM2", "desc2": "Matte Black Ridescape RD", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM"}, {"code":"ECETCNM2PHL02", "desc1": "Technium Eyewear CE-TCNM2", "desc2": "Matte Black Photochromic", "status":"available", "etd":"", "group": "TECHNIUM"},  {"code":"ESMCELSTCNM2000RSAR", "desc1": "Ridescape Lens TCNM2", "desc2": "Ridescape All Road", "status":"available", "etd":"", "group": "TECHNIUM"}, {"code":"ESMCELSTCNM2000RSBR", "desc1": "Ridescape Lens TCNM2", "desc2": "Ridescape Bright", "status":"available", "etd":"", "group": "TECHNIUM"}, {"code":"ESMCELSTCNM2000RSCL", "desc1": "Ridescape Lens TCNM2", "desc2": "Ridescape Cloudy", "status":"available", "etd":"", "group": "TECHNIUM"}, {"code":"ESMCELSTCNM2000RSTR", "desc1": "Ridescape Lens TCNM2", "desc2": "Ridescape Trail", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM"}, {"code":"ECETCNM2RDW02", "desc1": "Shimano Eyewear TCNM2", "desc2": "Matte White", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM"}, {"code":"ECETCNM2ARG36", "desc1": "Shimano Eyewear TCNM2AR", "desc2": "Mineral Gray", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM"}, {"code":"ECETCNM2BRL02", "desc1": "Shimano Eyewear TCNM2BR", "desc2": "Matte Black", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM"}, {"code":"ECETCNM2BRM20", "desc1": "Shimano Eyewear TCNM2BR", "desc2": "Transparent Bronze", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM"}, {"code":"ECETCNM2TRL02", "desc1": "Shimano Eyewear TCNM2TR", "desc2": "Matte Black", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM"}, {"code":"ECETCNM2TRP25", "desc1": "Shimano Eyewear TCNM2TR", "desc2": "Transparent Lilac", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM"}, {"code":"ESMCELSTCNM2000PCCL", "desc1": "Spare Lens TCNM2", "desc2": "PC Clear Lens", "status":"available", "etd":"", "group": "TECHNIUM"}]}, {"group": "TECHNIUM L", "cat": "SPORT", "name": "Technium L Photochromic Eyewear", "items": [   {"code":"ECETCNL2RDL02", "desc1": "Technium L Eyewear CE-TCNL2", "desc2": "Matte Black Ridescape RD", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM L"},   {"code":"ESMCELSTCNL2000RSAR", "desc1": "Ridescape Lens TCNL2", "desc2": "Ridescape All Road", "status":"available", "etd":"", "group": "TECHNIUM L"}, {"code":"ESMCELSTCNL2000RSBR", "desc1": "Ridescape Lens TCNL2", "desc2": "Ridescape Bright", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM L"}, {"code":"ESMCELSTCNL2000RSCL", "desc1": "Ridescape Lens TCNL2", "desc2": "Ridescape Cloudy", "status":"available", "etd":"", "group": "TECHNIUM L"}, {"code":"ESMCELSTCNL2000RSTR", "desc1": "Ridescape Lens TCNL2", "desc2": "Ridescape Trail", "status":"available", "etd":"", "group": "TECHNIUM L"}, {"code":"ECETCNL2ARG36", "desc1": "Shimano Eyewear TCNL2AR", "desc2": "Mineral Gray", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM L"}, {"code":"ECETCNL2BRL02", "desc1": "Shimano Eyewear TCNL2BR", "desc2": "Matte Black", "status":"etd", "etd":"2027-03-08", "group": "TECHNIUM L"}, {"code":"ECETCNL2TRL02", "desc1": "Shimano Eyewear TCNL2TR", "desc2": "Matte Black", "status":"available", "etd":"", "group": "TECHNIUM L"}, {"code":"ESMCELSTCNL2000PCCL", "desc1": "Spare Lens TCNL2", "desc2": "PC Clear Lens", "status":"available", "etd":"", "group": "TECHNIUM L"}]}, {"group": "PULSAR", "cat": "SPORT", "name": "Pulsar Ridescape Eyewear", "items": [    {"code":"ECEPLSR3PHL02", "desc1": "Pulsar Eyewear CE-PLSR3", "desc2": "Matte Black Photochromic", "status":"available", "etd":"", "group": "PULSAR"},  {"code":"ESMCELSPLSR3000RSAR", "desc1": "Ridescape Lens PLSR3", "desc2": "Ridescape All Road", "status":"available", "etd":"", "group": "PULSAR"}, {"code":"ESMCELSPLSR3000RSCL", "desc1": "Ridescape Lens PLSR3", "desc2": "Ridescape Cloudy", "status":"available", "etd":"", "group": "PULSAR"}, {"code":"ESMCELSPLSR3000RSTR", "desc1": "Ridescape Lens PLSR3", "desc2": "Ridescape Trail", "status":"available", "etd":"", "group": "PULSAR"}, {"code":"ECEPLSR3ARG36", "desc1": "Shimano Eyewear CE-PLSR3AR", "desc2": "Mineral Gray", "status":"etd", "etd":"2027-03-08", "group": "PULSAR"}, {"code":"ECEPLSR3ARE31", "desc1": "Shimano Eyewear CE-PLSR3AR", "desc2": "Sage Green", "status":"etd", "etd":"2027-03-08", "group": "PULSAR"}, {"code":"ECEPLSR3TRG12", "desc1": "Shimano Eyewear PLSR3TR", "desc2": "Frost Gray", "status":"available", "etd":"", "group": "PULSAR"}, {"code":"ECEPLSR3TRP16", "desc1": "Shimano Eyewear PLSR3TR", "desc2": "Lilac", "status":"etd", "etd":"2027-03-08", "group": "PULSAR"}, {"code":"ECEPLSR3TRL02", "desc1": "Shimano Eyewear PLSR3TR", "desc2": "Matte Black", "status":"available", "etd":"", "group": "PULSAR"}, {"code":"ESMCELSPLSR3000PCCL", "desc1": "Spare Lens PLSR3", "desc2": "PC Clear Lens", "status":"available", "etd":"", "group": "PULSAR"}]}, {"group": "RX-CLIP", "cat": "ACCESSORIES", "name": "RX-CLIP Prescription Insert", "items": [{"code":"ESMCERXCLIP4C010000", "desc1": "RX-CLIP CE-RXCLIP4", "desc2": "Clear", "status":"available", "etd":"", "group": "RX-CLIP"}]}];
 
 // ─── STATE ───────────────────────────────────────────────────────────────────
@@ -960,6 +1048,7 @@ function showCoverPage(btn) {
   document.getElementById('resultsInfo').style.display = 'none';
   document.getElementById('catalogContent').style.display = 'none';
   document.querySelector('header').style.display = 'none';
+  var _lg=document.getElementById('lensGuide'); if(_lg) _lg.style.display='none';
   document.getElementById('eyewearHero').style.display = 'none';
   // update cover page stats
   const totalModels = EYEWEAR_DATA.length;
@@ -979,6 +1068,7 @@ function setCat(cat, btn) {
   document.getElementById('resultsInfo').style.display = '';
   document.getElementById('catalogContent').style.display = '';
   document.querySelector('header').style.display = '';
+  var _lg=document.getElementById('lensGuide'); if(_lg) _lg.style.display='';
   document.getElementById('eyewearHero').style.display = '';
   // Update hero stats for selected category
   const catModels = EYEWEAR_DATA.filter(m => m.cat === cat);
@@ -1199,6 +1289,7 @@ function renderItemRow(it) {
     <div class="item-info">
       <span class="item-code">${it.code}</span>
       <span class="item-desc" style="${getColorStyle(it.desc2 || it.desc1)}">${it.desc2 || it.desc1}</span>
+      ${lensChip(it.code)}
     </div>
     ${statusBadge}
     <input type="number" class="qty-input" min="0" step="1"
@@ -1291,7 +1382,9 @@ function buildGallery(group, colorGroups) {
           <img src="${src}" alt="${label}" loading="lazy">
         </div>`;
     }).join('');
-    return `<div class="color-group-label" style="${getColorStyle(label)}">${label}</div><div class="color-group-grid">${thumbs}</div>`;
+    const head = cg.code
+      ? `${lensChip(cg.code)}<span style="${getColorStyle(label)}">${label}</span><span class="lens-code">${cg.code}</span>` : label;
+    return `<div class="color-group-label${cg.code ? ' has-lens' : ''}"${cg.code ? '' : ` style="${getColorStyle(label)}"`}>${head}</div><div class="color-group-grid">${thumbs}</div>`;
   }).join('');
 
   // Build detail HTML if available
@@ -1321,7 +1414,8 @@ function setGalImg(group, idx) {
   const mainImg = document.getElementById('gal-mainimg-' + group);
   if (!mainImg || !allImgs[idx]) return;
   mainImg.src = allImgs[idx];
-  const thumbs = document.querySelectorAll(`#gal-${group} .model-gallery-thumb`);
+  // looked up by id: names like "S-PHYRE SL" have a space and do not work in a selector
+  const thumbs = document.getElementById('gal-' + group).querySelectorAll('.model-gallery-thumb');
   thumbs.forEach(t => t.classList.toggle('active', parseInt(t.dataset.gidx) === idx));
   // Update lightbox click index
   const mainDiv = document.getElementById('gal-main-' + group);
@@ -1354,7 +1448,7 @@ function soldColorGroups(group, data) {
   (model ? model.items : []).forEach(it => {
     const v = variants[code(it.code)];
     const images = v && photos[norm(v.title)];
-    if (images) groups.push({ color: v.title.replace(/ with /i, ' \u00b7 ').replace(/ Lens$/i, '') + ' \u00b7 ' + it.code, images });
+    if (images) groups.push({ color: v.title.replace(/ with .*$/i, ''), code: it.code, images });
   });
   if (!groups.length) return null;
   if (extra.length) groups.push({ color: 'More photos', images: extra });
@@ -1881,7 +1975,71 @@ window.addEventListener('DOMContentLoaded', function() {
   setTimeout(stagger, 800);
 })();
 </script>
+<script src="photo-follow.js?v=20261229a"></script>
 <script src="na-guard.js?v=1"></script>
 <script src="xmas.js?v=20261222a"></script>
+<script>
+/* RIDESCAPE lens guide: lens facts from Shimano's RIDESCAPE pages; "In this book" is worked out from EYEWEAR_DATA */
+(function(){
+  var LENSES=EYE_LENSES;
+  function build(){
+    var grid=document.getElementById('lensGuideGrid'); if(!grid||typeof EYEWEAR_DATA==='undefined') return;
+    grid.innerHTML=LENSES.map(function(L){
+      var models=[];
+      EYEWEAR_DATA.forEach(function(g){
+        if(String(g.cat).toUpperCase()==='ACCESSORIES') return;
+        var hit=(g.items||[]).some(function(it){ return lensOf(it.code)===L; });
+        if(hit && models.indexOf(g.group)<0) models.push(g.group);
+      });
+      return '<div class="lg-card"><div class="lg-top"><span class="lg-sw" style="background:'+L.sw+'"></span>'+
+        '<div><div class="lg-name">'+L.name+'</div><div class="lg-code">RIDESCAPE '+(L.code==='PH'?'GRAY':L.code)+'</div></div>'+(L.vlt?'<span class="lg-vlt">VLT<br>'+L.vlt+'</span>':'')+'</div>'+
+        '<div class="lg-use">'+L.use+'</div>'+
+        (models.length?'<div class="lg-in">In this book: '+models.join(', ')+'</div>':'')+'</div>';
+    }).join('');
+  }
+  function bar(){
+    var g=document.getElementById('lensGuide'),b=document.getElementById('lensBar'),hd=document.querySelector('header'); if(!g||!b) return;
+    var more=document.getElementById('lensBarMore');
+    document.getElementById('lensBarChips').innerHTML=LENSES.map(function(L){
+      return '<span class="lens-chip" data-lens="'+L.code+'" tabindex="0"><span class="lens-sw" style="background:'+L.sw+'"></span><b>'+L.name.replace('&shy;','')+'</b><i>'+L.short.replace('&','&amp;')+'</i>'+(L.vlt?'<em>VLT '+L.vlt+'</em>':'')+'</span>';
+    }).join('');
+    b.querySelector('.lg-grid').innerHTML=document.getElementById('lensGuideGrid').innerHTML;
+    function full(v){ b.classList.toggle('full',v); more.setAttribute('aria-expanded',v); more.textContent=v?'Close':'Details'; }
+    more.addEventListener('click',function(){ full(!b.classList.contains('full')); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') full(false); });
+    var wait=false;
+    function upd(){
+      wait=false;
+      var top=hd?Math.max(0,hd.getBoundingClientRect().bottom):0, r=g.getBoundingClientRect(), on=r.height>0&&r.bottom<top;
+      b.style.setProperty('--lb-top',top+'px');
+      if(on!==b.classList.contains('on')){ b.classList.toggle('on',on); b.setAttribute('aria-hidden',!on); if(!on) full(false); }
+    }
+    function ask(){ if(!wait){ wait=true; requestAnimationFrame(upd); } }
+    window.addEventListener('scroll',ask,{passive:true}); window.addEventListener('resize',ask); upd();
+  }
+  function tip(){
+    var t=document.createElement('div'),cur=null; t.id='lensTip'; t.lang='en'; t.setAttribute('role','tooltip'); document.body.appendChild(t);
+    function chip(e){ return e.target&&e.target.closest?e.target.closest('.lens-chip[data-lens]'):null; }
+    function hide(){ if(cur){ cur.removeAttribute('aria-describedby'); cur=null; t.classList.remove('on'); } }
+    function show(c){
+      if(c===cur) return; hide();
+      var L=LENSES.find(function(l){ return l.code===c.dataset.lens; }); if(!L) return;
+      cur=c; c.setAttribute('aria-describedby','lensTip');
+      t.innerHTML='<b>RIDESCAPE '+(L.code==='PH'?'GRAY':L.code)+(L.vlt?' \u00b7 VLT '+L.vlt:'')+'</b>'+L.use;
+      var r=c.getBoundingClientRect(),w=t.offsetWidth,ht=t.offsetHeight,y=r.bottom+8;
+      if(y+ht>window.innerHeight-50) y=r.top-ht-8;
+      t.style.left=Math.max(10,Math.min(r.left,window.innerWidth-w-10))+'px'; t.style.top=y+'px'; t.classList.add('on');
+    }
+    document.addEventListener('pointerover',function(e){ if(e.pointerType==='touch') return; var c=chip(e); if(c) show(c); else hide(); });
+    document.addEventListener('focusin',function(e){ var c=chip(e); if(c) show(c); });
+    document.addEventListener('focusout',function(e){ if(chip(e)) hide(); });
+    document.addEventListener('click',function(e){ var c=chip(e); if(c) show(c); else hide(); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') hide(); });
+    window.addEventListener('scroll',hide,{passive:true,capture:true});
+  }
+  function init(){ build(); bar(); tip(); var d=document.getElementById('lensGuide'); if(d && window.innerWidth<760) d.removeAttribute('open'); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+</script>
 </body>
 </html>
