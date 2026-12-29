@@ -3235,6 +3235,31 @@ Object.assign(LAZER_IMAGES, (function(){
   return out;
 })());
 
+/* Images by item code — same format as PRO_IMG_FILES / PRO_IMG_MAP in pro.html.
+   Filled by the stock update from all_items (Images sheet): new files go to the end
+   of LZ_SKU_FILES, new codes to the end of the map ("CODE:0,1,2;CODE:3").
+   Only used for colours that have no pictures in LAZER_IMAGES above. */
+const LZ_SKU_FILES = "".split('|');
+const LZ_SKU_MAP   = (function(){
+  var m = Object.create(null);
+  "".split(';').forEach(function(p){
+    var i = p.indexOf(':');
+    if (i > 0) m[p.slice(0, i)] = p.slice(i + 1).split(',');
+  });
+  return m;
+})();
+function lzSkuImgs(mn, colorName){
+  var files = LZ_SKU_FILES, out = [];
+  var items = (RAW[mn] && RAW[mn].colors && RAW[mn].colors[colorName]) || [];
+  items.forEach(function(it){
+    (LZ_SKU_MAP[it.sku] || []).forEach(function(id){
+      var url = files[+id] && LZ_IMG_BASE + encodeURIComponent(files[+id]);
+      if (url && out.indexOf(url) === -1) out.push(url);
+    });
+  });
+  return out;
+}
+
 // ─── PRODUCT DETAILS (from lazersport.com) ──────────────────────────────────
 const LAZER_DETAILS = {
   "VOLANTE": {
@@ -3370,7 +3395,7 @@ function imgCandidates(mn, colorName, sz) {
     let imgs = LAZER_IMAGES[mn][colorName];
     return Array.isArray(imgs) ? imgs : [ imgs ]; 
   }
-  return []; 
+  return lzSkuImgs(mn, colorName);
 }
 
 // Assign a new source to a reused <img>. The retry flag and the hidden state are
