@@ -1,0 +1,19 @@
+/* Magnifier badge on the big product photo: shows that a click enlarges it.
+   Used by shoes, pedals, eyewear, lazer, pro, softgoods and bikefitting.
+   It is only a picture on top; the click goes through to the photo itself. */
+.model-gallery-main, .bf-gallery-main { position: relative; cursor: zoom-in; }
+.model-gallery-main:has(> img)::before,
+.bf-gallery-main:not(.noimg)::before {
+  content: ''; position: absolute; right: 8px; bottom: 8px; z-index: 2;
+  width: 32px; height: 32px; border-radius: 50%; pointer-events: none;
+  background: rgba(0, 130, 202, .92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21M10.5 7.8v5.4M7.8 10.5h5.4'/%3E%3C/svg%3E") center / 18px no-repeat;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .35);
+  transition: transform .15s, background-color .15s;
+}
+.model-gallery-main:hover::before, .bf-gallery-main:hover::before { transform: scale(1.12); background-color: #0082CA; }
+/* no photo, nothing to enlarge */
+.model-gallery-main:has(> img[style*="none"])::before { display: none; }
+@media (max-width: 768px) {
+  .model-gallery-main:has(> img)::before, .bf-gallery-main:not(.noimg)::before { width: 28px; height: 28px; right: 6px; bottom: 6px; background-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .model-gallery-main::before, .bf-gallery-main::before { transition: none; } }

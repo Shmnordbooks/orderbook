@@ -36,8 +36,8 @@
     --accent2: #ff6b00;
     --gold: #c9a84c;
     --text: #e8e8f0;
-    --text-muted: #6b6b82;
-    --text-dim: #3a3a52;
+    --text-muted: #a9a9be;
+    --text-dim: #8c8ca6;
     --avail: #00c896;
     --etd: #ff9500;
     --unavail: #ff3b5c;
@@ -675,6 +675,7 @@ html.light .sidebar a:hover {
   font-weight: 700 !important;
 }
 </style>
+<link rel="stylesheet" href="gallery-zoom.css?v=20261229a">
 </head>
 <body data-catalog="lazer">
 <!-- ═══════════════════════════════════════════════════════════
@@ -3181,9 +3182,9 @@ var COLOR_MAP = {
   'harbor grey':    '#8a9aa8',
   'harbour grey':   '#8a9aa8',
   'latte':          '#c8a882',
-  'tyrian':         '#9a3060',
+  'tyrian':         '#d0608f',
   'copper':         '#c87848',
-  'mulberry':       '#8a4068',
+  'mulberry':       '#c27aa0',
   'taupe':          '#a89888',
   'moss':           '#6a8a5a',
   'celadon':        '#88c8a8',
@@ -3208,7 +3209,7 @@ var COLOR_MAP = {
   'lemongrass':     '#c8d868',
   'fort knox':      '#c8a848',
   'deep green flash':'#388850',
-  'matte tyrian':   '#9a3060',
+  'matte tyrian':   '#d0608f',
   'electric blue':  '#00b4d8',
 };
 
@@ -4087,6 +4088,7 @@ window.addEventListener('DOMContentLoaded',()=>{
 (function(){try{var m=0,s={};Object.keys(RAW).forEach(function(k){m++;(RAW[k].items||[]).forEach(function(i){s[i.sku]=1})});
 var a=document.getElementById('hModels'),b=document.getElementById('hSKUs');if(a)a.textContent=m;if(b)b.textContent=Object.keys(s).length;}catch(e){}})();
 </script>
+<script src="best-sellers.js?v=20261229d"></script>
 <script src="na-guard.js?v=1"></script>
 <script src="xmas.js?v=20261222a"></script>
 </body>
