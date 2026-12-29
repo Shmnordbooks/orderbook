@@ -1328,6 +1328,39 @@ function setGalImg(group, idx) {
   if (mainDiv) mainDiv.onclick = () => openLightbox(group, idx);
 }
 
+// Only show photos of the versions we sell. Shimano's product data lists every
+// version with its item code; its photos carry the version name in the alt text
+// ("#color_matte-black-with-ridescape-ar-(all-road)-lens|..."). Versions whose code
+// is not in EYEWEAR_DATA are dropped, so the list follows our items by itself.
+// Returns null when nothing matches (the caller then shows all photos, as before).
+function soldColorGroups(group, data) {
+  const model = EYEWEAR_DATA.find(m => m.group === group);
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const code = s => String(s || '').trim().toUpperCase().replace(/^\+/, '');
+  const variants = {};
+  (data.variants || []).forEach(v => { if (v && v.sku) variants[code(v.sku)] = v; });
+  const photos = {}, extra = [];
+  (data.media || []).forEach(m => {
+    const src = m.src || (m.preview_image && m.preview_image.src);
+    if (!src) return;
+    const url = src.replace(/(\.\w+)$/, '_800x$1');
+    const alt = m.alt || '';
+    if (alt.indexOf('#color_') === 0) {
+      const key = norm(alt.split('|')[0].slice(7));
+      (photos[key] = photos[key] || []).push(url);
+    } else if (alt !== 'size_chart_fr') extra.push(url);
+  });
+  const groups = [];
+  (model ? model.items : []).forEach(it => {
+    const v = variants[code(it.code)];
+    const images = v && photos[norm(v.title)];
+    if (images) groups.push({ color: v.title.replace(/ with /i, ' \u00b7 ').replace(/ Lens$/i, '') + ' \u00b7 ' + it.code, images });
+  });
+  if (!groups.length) return null;
+  if (extra.length) groups.push({ color: 'More photos', images: extra });
+  return groups;
+}
+
 async function loadGallery(group) {
   if (galCache[group] !== undefined) {
     if (galCache[group]) buildGallery(group, galCache[group]);
@@ -1373,7 +1406,7 @@ async function loadGallery(group) {
     }
 
     // Build color groups array
-    const colorGroups = Object.entries(colorMap)
+    const colorGroups = soldColorGroups(group, data) || Object.entries(colorMap)
       .filter(([, imgs]) => imgs.length > 0)
       .map(([color, images]) => ({ color, images }));
 
