@@ -39,7 +39,7 @@
    - BHR           : calendar.bh
    - KAZ           : cycling.kz (federation), athletex.kz (Tengri series)
    - UZB           : velosport.uz (federation), ozsport.uz
-   Last checked: 2026-12-28
+   Last checked: 2026-12-30
    ============================================================ */
 /* Email address that receives "Suggest an event" forms from dealers.
    Leave empty ("") to hide the Suggest button. */
@@ -47,7 +47,7 @@ window.SHIMANO_EVENTS_CONTACT = "tuncay.gecim@shimano-eu.com";
 
 /* Date the calendar was last checked — shown as "UPDATED 14 OCT" in the panel header.
    Update together with "Last checked" above on every scan. */
-window.SHIMANO_EVENTS_UPDATED = "2026-12-28";
+window.SHIMANO_EVENTS_UPDATED = "2026-12-30";
 
 window.SHIMANO_EVENTS = [
   {
@@ -213,20 +213,6 @@ window.SHIMANO_EVENTS = [
     url: "https://www.ahotu.com/event/ironman-oman"
   },
   {
-    name: "Al Ain ITT Challenge",
-    start: "2026-11-28", end: "2026-11-28",
-    city: "Al Ain", country: "UAE",
-    type: "local", label: "Time Trial",
-    url: "https://www.sported.ae/race-calendar/"
-  },
-  {
-    name: "Hudayriyat Women R3",
-    start: "2026-11-29", end: "2026-11-29",
-    city: "Abu Dhabi", country: "UAE",
-    type: "local", label: "Women's Series",
-    url: "https://www.sported.ae/race-calendar/"
-  },
-  {
     name: "Hudayriyat Women R4",
     start: "2026-12-06", end: "2026-12-06",
     city: "Abu Dhabi", country: "UAE",
@@ -239,13 +225,6 @@ window.SHIMANO_EVENTS = [
     city: "Jeddah", country: "KSA",
     type: "triathlon", label: "World Cup",
     url: "https://triathlon.org/news/new-dates-for-saudi-arabia-t100-and-world-triathlon-cup-in-jeddah"
-  },
-  {
-    name: "UAE Tour Jebel Hafeet",
-    start: "2026-11-28", end: "2026-11-28",
-    city: "Al Ain", country: "UAE",
-    type: "community", label: "Hill Climb",
-    url: "https://adsc.ae/events/"
   },
   {
     name: "Oman Tri Series R4",
