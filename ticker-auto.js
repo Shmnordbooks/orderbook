@@ -8,7 +8,7 @@ window.SHIMANO_TICKER_AUTO = [
     "auto": "stamp"
   },
   {
-    "title": "HARDGOODS: new – Shift/Brake Lever R 12s, Crankset 12-Speed, Tire MTB Mazza Anth/Blk/Blk",
+    "title": "HARDGOODS: new – Crankset 12-Speed, Shift/Brake Lever R 12s, Tire MTB Mazza Anth/Blk/Blk",
     "link": "hardgoods.html",
     "added": "2026-12-30",
     "auto": "change",
