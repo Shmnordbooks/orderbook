@@ -20,7 +20,7 @@ window.SHIMANO_TICKER_AUTO = [
     ]
   },
   {
-    "title": "HARDGOODS: 59 back in stock",
+    "title": "HARDGOODS: 58 back in stock",
     "link": "hardgoods.html",
     "added": "2026-12-30",
     "auto": "change",
@@ -41,7 +41,6 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "EFC4703CX090", "n": "Crankset 10-Speed", "d": "FC-4703 50/39/30T 170mm", "g": "Crankset", "t": "2026-12-30"},
       {"c": "EFC4703DX090", "n": "Crankset 10-Speed", "d": "FC-4703 50/39/30T 172.5mm", "g": "Crankset", "t": "2026-12-30"},
       {"c": "EFC4703EX090", "n": "Crankset 10-Speed", "d": "FC-4703 50/39/30T 175mm", "g": "Crankset", "t": "2026-12-30"},
-      {"c": "IFCR9200PXEX04", "n": "Crankset 11-Speed", "d": "FC-R9200PX 50/34T 175mm", "g": "Crankset", "t": "2026-12-25"},
       {"c": "IFCR8100PAXXF", "n": "Crankset 12-Speed", "d": "FC-R8100 165mm w/o CR", "g": "Crankset", "t": "2026-12-30"},
       {"c": "EFCU20011CB0C", "n": "Crankset 7/8-Speed", "d": "FC-U2001-1 40T 170mm w/ CG", "g": "Crankset", "t": "2026-12-29"},
       {"c": "EFCU20011CB0X", "n": "Crankset 7/8-Speed", "d": "FC-U2001-1 40T 170mm w/o CG", "g": "Crankset", "t": "2026-12-24"},
