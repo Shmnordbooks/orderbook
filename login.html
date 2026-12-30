@@ -180,7 +180,14 @@
       var logo = logoKey ? DEALER_LOGOS[logoKey] : '';
       sessionStorage.setItem('dealerLogo', logo);
       
-      window.location.href = 'index.html';
+      // Return to the page the visitor came from (e.g. a product link in the newsletter)
+      var back = 'index.html';
+      try {
+        var ref = new URL(document.referrer);
+        var page = ref.pathname.split('/').pop();
+        if (ref.origin === location.origin && /^[\w-]+\.html$/.test(page) && page !== 'login.html') back = page + ref.search + ref.hash;
+      } catch (e) {}
+      window.location.href = back;
     } else {
       errEl.textContent = 'Invalid code. Please try again.';
       input.select();
