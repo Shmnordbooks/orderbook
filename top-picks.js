@@ -98,7 +98,6 @@
         { code: 'IFCR9200AX26', model: 'FC-R9200', tag: 'Crankset', spec: '12-speed · 52/36T 165mm' },
         { code: 'IFCR8100AX26', model: 'FC-R8100', tag: 'Crankset', spec: '12-speed · 52/36T 165mm' },
         { code: 'IFCR8100CX26', model: 'FC-R8100', tag: 'Road · Ultegra', spec: '2x12 · 52/36T · 170mm' },
-        { code: 'IFCR9200PXCX40', model: 'FC-R9200PX', tag: 'Crankset', spec: '11-speed · 54/40T 170mm' },
         { code: 'IFCR9200CX40', model: 'FC-R9200', tag: 'Crankset', spec: '12-speed · 54/40T 170mm' },
         { code: 'IFCR9200MX40', model: 'FC-R9200', tag: 'Crankset', spec: '12-speed · 54/40T 160mm w/o CG' },
         { code: 'IFCR7100AX26', model: 'FC-R7100', tag: 'Crankset', spec: '12-speed Black · 52/36T 165mm' },
