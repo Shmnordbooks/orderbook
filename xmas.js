@@ -2,18 +2,19 @@
    CHRISTMAS / NEW YEAR DECORATIONS  (self-contained)
    - Light snowfall for a few seconds every time a page opens
    - Small Santa hat on the HARDGOODS title of the main menu
-   - Active only between ACTIVE_FROM and ACTIVE_TO (month-day)
+   - Active from ACTIVE_FROM until ACTIVE_TO (month-day hour, Turkey time)
    - Dealers can switch snow off with the small ❄ button
    To remove everything: delete this file's <script> tags.
    ============================================================ */
 (function () {
-  var ACTIVE_FROM = '12-01', ACTIVE_TO = '01-07';
+  var ACTIVE_FROM = '12-01 00', ACTIVE_TO = '01-01 18';
   var SNOW_SECONDS = 14;         /* how long new flakes keep falling */
   var FLAKES = 70;
 
-  var d = new Date(), md = ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  /* Turkey time (UTC+3), so it ends at the same moment for every dealer */
+  var md = new Date(Date.now() + 3 * 3600000).toISOString().slice(5, 13).replace('T', ' ');
   var force = /[?&]xmas=1/.test(location.search);
-  if (!force && !(md >= ACTIVE_FROM || md <= ACTIVE_TO)) return;
+  if (!force && !(md >= ACTIVE_FROM || md < ACTIVE_TO)) return;
 
   var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
                 set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
