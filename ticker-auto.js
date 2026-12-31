@@ -2,37 +2,21 @@
    Replaced on every stock update push. */
 window.SHIMANO_TICKER_AUTO = [
   {
-    "title": "Stock updated: 30 Dec 2026",
-    "added": "2026-12-30",
-    "expires": "2027-01-06",
+    "title": "Stock updated: 31 Dec 2026",
+    "added": "2026-12-31",
+    "expires": "2027-01-07",
     "auto": "stamp"
   },
   {
-    "title": "HARDGOODS: new – Crankset 12-Speed, Shift/Brake Lever R 12s, Tire MTB Mazza Anth/Blk/Blk",
+    "title": "HARDGOODS: 42 back in stock",
     "link": "hardgoods.html",
-    "added": "2026-12-30",
+    "added": "2026-12-31",
     "auto": "change",
-    "expires": "2027-01-06",
-    "items": [
-      {"c": "IFCR8100PMXXF", "n": "Crankset 12-Speed", "d": "FC-R8100 160mm w/o CG", "g": "Crankset", "t": "2026-12-24"},
-      {"c": "ISTR9270RF", "n": "Shift/Brake Lever R 12s", "d": "ST-R9270 Dura-Ace", "g": "STI Shifters Sets", "t": "2026-12-30"},
-      {"c": "11A00230", "n": "Tire MTB Mazza Anth/Blk/Blk", "d": "60-622/29x2.4 TNT G2", "g": "Vittoria", "t": "2026-12-24"}
-    ]
-  },
-  {
-    "title": "HARDGOODS: 58 back in stock",
-    "link": "hardgoods.html",
-    "added": "2026-12-30",
-    "auto": "change",
-    "expires": "2027-01-06",
+    "expires": "2027-01-07",
     "items": [
       {"c": "IFCR9200PCXXF", "n": "Crankset 12-Speed", "d": "FC-R9200P 170mm", "t": "2026-12-30"},
       {"c": "EBBUN300B17X", "n": "Bottom Bracket BSA 117.5/68mm", "d": "BB-UN300 Square", "g": "Bottom Bracket", "t": "2026-12-25"},
-      {"c": "EBLMT401RLL", "n": "Brake Lever Right 2-fgr Black", "d": "BL-MT401 Disc Brake", "g": "Brake Sets", "t": "2026-12-24"},
       {"c": "EBLT4000RL", "n": "Brake Lever Right 2-fgr Black", "d": "BL-T4000 Alivio V-Brake", "g": "Brake Sets", "t": "2026-12-29"},
-      {"c": "EMT4104JRRXRA170", "n": "Disc Brake Set Rear Black", "d": "BL-UR405(R), BR-MT410(R)", "g": "Brake Sets", "t": "2026-12-24"},
-      {"c": "EBRC6001RCB", "n": "Roller Brake Rear", "d": "BR-C6001 Nexusw/7.2mmWashBC3/8", "g": "Brake Sets", "t": "2026-12-24"},
-      {"c": "EBRC6001RDB", "n": "Roller Brake Rear", "d": "BR-C6001 Nexusw/9.7mmWashBC3/8", "g": "Brake Sets", "t": "2026-12-24"},
       {"c": "Y8G698080", "n": "BrakeShoes Set R55C3 Cart-type", "d": "BR-6700 Ultegra 1 pair", "g": "Brake Shoes", "t": "2026-12-30"},
       {"c": "IBCMTBBOX01", "n": "Outer Roll M-System", "d": "MTB Black 40m", "g": "Cables", "t": "2026-12-30"},
       {"c": "ESMSLINNER01", "n": "Shift Inner Cable", "d": "1.2x2100mm 10pcs", "g": "Cables", "t": "2026-12-29"},
@@ -43,17 +27,13 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "EFC4703EX090", "n": "Crankset 10-Speed", "d": "FC-4703 50/39/30T 175mm", "g": "Crankset", "t": "2026-12-30"},
       {"c": "IFCR8100PAXXF", "n": "Crankset 12-Speed", "d": "FC-R8100 165mm w/o CR", "g": "Crankset", "t": "2026-12-30"},
       {"c": "EFCU20011CB0C", "n": "Crankset 7/8-Speed", "d": "FC-U2001-1 40T 170mm w/ CG", "g": "Crankset", "t": "2026-12-29"},
-      {"c": "EFCU20011CB0X", "n": "Crankset 7/8-Speed", "d": "FC-U2001-1 40T 170mm w/o CG", "g": "Crankset", "t": "2026-12-24"},
       {"c": "EFCU60302AX04", "n": "Crankset 9/10-Speed", "d": "FC-U6030-2 50-34T 165mm w/o CG", "g": "Crankset", "t": "2026-12-29"},
       {"c": "EFCU40001EA2", "n": "Crankset 9/10/11-Speed", "d": "FC-U4000-1 32T 175mm", "g": "Crankset", "t": "2026-12-29"},
-      {"c": "EFCU60001CXA2", "n": "Crankset 9/10/11-Speed", "d": "FC-U6000-1 32T 170mm", "g": "Crankset", "t": "2026-12-24"},
-      {"c": "EFCU60301CXB2X", "n": "Crankset 9/10/11-Speed", "d": "FC-U6030-1 42T 170mm w/o CG", "g": "Crankset", "t": "2026-12-24"},
       {"c": "EFCUT40012AA2", "n": "Crankset 9/10/11-Speed", "d": "FC-UT400 32T165mm w/oCG 52mmCL", "g": "Crankset", "t": "2026-12-30"},
       {"c": "EFCU60301CXB0XS", "n": "Crankset 9/10/11-Speed PS", "d": "FC-U6030-1 40T 170mm w/o CG", "g": "Crankset", "t": "2026-12-29"},
       {"c": "IEWJC130MM", "n": "Y-Split Rooting", "d": "EW-JC130-MM, E-Tube Connector", "g": "DI2", "t": "2026-12-30"},
       {"c": "EFDU4010LX3", "n": "Front Derailleur Double", "d": "FD-U4010-L 34.9mm TS LC 63-68", "g": "Dreailleur", "t": "2026-12-29"},
       {"c": "ERDU6000GSS", "n": "Rear Derailleur 10/11s PS", "d": "RD-U6000 Cues", "g": "Dreailleur", "t": "2026-12-29"},
-      {"c": "ERDU602011SGS", "n": "Rear Derailleur 11s SGS", "d": "RD-U6020-11 Cues", "g": "Dreailleur", "t": "2026-12-24"},
       {"c": "ERDTY500D", "n": "Rear Derailleur 6/7s", "d": "RD-TY500 Tourney", "g": "Dreailleur", "t": "2026-12-30"},
       {"c": "ERDTY21BGSDL", "n": "Rear Derailleur 6s Black GS", "d": "RD-TY21 Tourney", "g": "Dreailleur", "t": "2026-12-30"},
       {"c": "ERDTY21BSSDL", "n": "Rear Derailleur 6s Black SS", "d": "RD-TY21 Tourney", "g": "Dreailleur", "t": "2026-12-30"},
@@ -62,38 +42,29 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "EFHTC500MSBB", "n": "Freehub 12s 148/32 Thru Black", "d": "FH-TC500-MS-B Disc Brake CL", "g": "HUBS", "t": "2026-12-29"},
       {"c": "EFHTC600MSBBL", "n": "Freehub 12s 148/32 Thru Black", "d": "FH-TC600-HM-B Disc Brake CL", "g": "HUBS", "t": "2026-12-29"},
       {"c": "EFHTC600HMBBL", "n": "Freehub 8/10s 148/32 ThruBlack", "d": "FH-TC600-HM-B Disc Brake CL", "g": "HUBS", "t": "2026-12-30"},
-      {"c": "EHBQC400BALP", "n": "Front Hub 100/32 Black", "d": "HB-QC400 Disc Brake CL", "g": "HUBS", "t": "2026-12-24"},
-      {"c": "EHBM5100A", "n": "Front Hub 100/36 Black", "d": "HB-M5100 Deore Disc Brake CL", "g": "HUBS", "t": "2026-12-24"},
       {"c": "EHBQC400AALP", "n": "Front Hub 100/36 Black", "d": "HB-QC400 Disc Brake CL", "g": "HUBS", "t": "2026-12-30"},
-      {"c": "ERTCL300S", "n": "Rotor 160mm Lock Int.&Ext.", "d": "RT-CL300 w/LRing", "g": "Rotors", "t": "2026-12-24"},
       {"c": "ESLC70005DXL210LA", "n": "Shift Lever Black 5s", "d": "SL-C7000 Nexus for CJ-C7000", "g": "Shifters", "t": "2026-12-30"},
       {"c": "ESLRV300LNB", "n": "Shift Lever Left 3s w/ OGD", "d": "SL-RV300-LN", "g": "Shifters", "t": "2026-12-30"},
       {"c": "ESLM3157RA", "n": "Shift Lever Right 7s w/ OGD", "d": "SL-M315-7R", "g": "Shifters", "t": "2026-12-30"},
-      {"c": "ESLRV3007RA", "n": "Shift Lever Right 7s w/ OGD", "d": "SL-RV300-7R", "g": "Shifters", "t": "2026-12-24"},
       {"c": "ESLTX50R7AT", "n": "Shift Lever Right 7s w/ OGD", "d": "SL-TX50 Tourney", "g": "Shifters", "t": "2026-12-30"},
       {"c": "ESLC70005210LA", "n": "Shift Lever Silver 5s", "d": "SL-C7000 Nexus for CJ-C7000", "g": "Shifters", "t": "2026-12-30"},
-      {"c": "Y73E98020", "n": "Cassette Joint Unit Belt Drive", "d": "CJ-8S20", "g": "Spare Parts", "t": "2026-12-29"},
+      {"c": "Y0JK98010", "n": "Bracket Cover Pair", "d": "ST-RX810", "g": "Spare Parts", "t": "2026-12-31"},
       {"c": "Y3TH98020", "n": "Hub Axle Rear", "d": "FH-M788", "g": "Spare Parts", "t": "2026-12-25"},
       {"c": "ESTEF5004LVSBL", "n": "Shift/Brake Lever Left 3s", "d": "ST-EF500 4F Black", "g": "STI Shifters Sets", "t": "2026-12-29"},
       {"c": "ESTEF515LBL", "n": "Shift/Brake Lever Left 3s", "d": "ST-EF515-L Black", "g": "STI Shifters Sets", "t": "2026-12-29"},
       {"c": "ESTEF5004RV7AL", "n": "Shift/Brake Lever Right 7s", "d": "ST-EF500 4F Black", "g": "STI Shifters Sets", "t": "2026-12-29"},
       {"c": "IEWSW300A", "n": "Satellite System On/Off Switch", "d": "EW-SW300", "g": "Switch", "t": "2026-12-30"},
       {"c": "11A00515", "n": "Tire MTB Barzo FBlk", "d": "55-622/29x2.25 TLR", "g": "Vittoria", "t": "2026-12-30"},
-      {"c": "EWHM8200LREBD7", "n": "Wheel Rear M8200 12s", "d": "Tubeless 27.5", "g": "WH", "t": "2026-12-24"},
-      {"c": "EWHMT601LFEBD7B", "n": "Wheel Front MT601", "d": "Tubeless 27.5", "g": "Wheels", "t": "2026-12-24"},
-      {"c": "EWHMT601LFEBD9B", "n": "Wheel Front MT601", "d": "Tubeless 29", "g": "Wheels", "t": "2026-12-24"},
-      {"c": "EWHR9370C60LFEDB", "n": "Wheel Front WH-R9370-C60-TL", "d": "Tubeless Disc Brake Ethru", "g": "Wheels", "t": "2026-12-24"},
       {"c": "EWHR9370C60LREDB", "n": "Wheel Rear WH-R9370-C60-TL", "d": "Tubeless Disc Brake Ethru", "g": "Wheels", "t": "2026-12-29"}
     ]
   },
   {
-    "title": "SHOES: 12 back in stock",
+    "title": "SHOES: 10 back in stock",
     "link": "shoes.html",
-    "added": "2026-12-30",
+    "added": "2026-12-29",
     "auto": "change",
-    "expires": "2027-01-06",
+    "expires": "2027-01-05",
     "items": [
-      {"c": "ESHRC503MGW01S44000", "n": "Bicycle Shoes RC503", "d": "White 44.0", "t": "2026-12-30"},
       {"c": "ESHRC810MCK14S38000", "n": "Bicycle Shoes SH-RC810", "d": "Peach 38.0", "t": "2026-12-29"},
       {"c": "ESHRC810MCW01S38000", "n": "Bicycle Shoes SH-RC810", "d": "White 38.0", "t": "2026-12-29"},
       {"c": "ESHRC810MCW01N39500", "n": "Bicycle Shoes SH-RC810", "d": "White Narrow 39.5", "t": "2026-12-29"},
@@ -103,8 +74,7 @@ window.SHIMANO_TICKER_AUTO = [
       {"c": "ESHRC910MCW01N44000", "n": "Bicycle Shoes SH-RC910", "d": "White Narrow 44.0", "t": "2026-12-29"},
       {"c": "ESHRP102MGL01S41000", "n": "Bicycle Shoes SH-RP102", "d": "Black 41.0", "t": "2026-12-29"},
       {"c": "ESHRX600WCG27W39000", "n": "Bicycle Shoes SH-RX600", "d": "Women Stone Gray 39.0", "t": "2026-12-29"},
-      {"c": "ESHXC703MCL01S44500", "n": "Bicycle Shoes XC703", "d": "Black 44.5", "t": "2026-12-29"},
-      {"c": "ESHXC903MCW01E44000", "n": "Bicycle Shoes XC903", "d": "White Wide 44.0", "t": "2026-12-24"}
+      {"c": "ESHXC703MCL01S44500", "n": "Bicycle Shoes XC703", "d": "Black 44.5", "t": "2026-12-29"}
     ]
   },
   {
@@ -128,8 +98,6 @@ window.SHIMANO_TICKER_AUTO = [
     "auto": "change",
     "expires": "2027-01-06",
     "items": [
-      {"c": "PRSP0114", "n": "LT SEATPOST", "d": "400MM / 27.2MM / 0MM OFFSET", "g": "seatposts", "t": "2026-12-30"},
-      {"c": "PRSP0116", "n": "LT SEATPOST", "d": "400MM / 27.2MM / 20MM OFFSET", "g": "seatposts", "t": "2026-12-30"},
       {"c": "PRSP0118", "n": "LT SEATPOST", "d": "400MM / 30.9MM / 0MM OFFSET", "g": "seatposts", "t": "2026-12-30"}
     ]
   },
